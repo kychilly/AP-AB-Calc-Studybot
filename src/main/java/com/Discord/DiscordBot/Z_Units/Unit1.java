@@ -13,806 +13,542 @@ public class Unit1 {
     // Replace unit4Questions with unit1Questions.add
     public static void initializeUnit1Questions() {
         unit1Questions.add(new Question(
-                "Which of the following is a property of water that results from hydrogen bonding?",
-                "High heat capacity",
-                "Ionic bonding",
-                "Nonpolar covalent bonds",
-                "Low boiling point",
+                "Evaluate: lim(x->2) (x^2 - 4)/(x - 2)",
+                "2", "4", "0", "Does not exist",
                 "A", 1, 0, "easy"));
 
-        unit1Questions.add(new Question(
-                "Which macromolecule is primarily responsible for storing genetic information?",
-                "Carbohydrates",
-                "Proteins",
-                "Nucleic acids",
-                "Lipids",
-                "C", 1, 1, "easy"));
 
         unit1Questions.add(new Question(
-                "Which of the following best describes an enzyme's function?",
-                "Provides energy for reactions",
-                "Lowers the activation energy of a reaction",
-                "Changes the equilibrium of a reaction",
-                "Acts as a substrate",
-                "B", 1, 2, "medium"));
+                "Find: lim(x->0) (sin x)/x",
+                "0", "1", "Does not exist", "Infinity",
+                "B", 1, 1, "easy"));
+
 
         unit1Questions.add(new Question(
-                "What type of bond holds together the two strands of a DNA double helix?",
-                "Ionic bond",
-                "Covalent bond",
-                "Hydrogen bond",
-                "Peptide bond",
-                "C", 1, 3, "easy"));
+                "Determine if f(x) = 1/x is continuous at x=0.",
+                "Yes, continuous everywhere", "No, discontinuous at x=0", "Yes, because limit exists", "Removable discontinuity",
+                "B", 1, 2, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which of the following molecules is a polymer made of amino acids?",
-                "Carbohydrate",
-                "Protein",
-                "Lipid",
-                "Nucleic acid",
-                "B", 1, 4, "medium"));
+                "Evaluate: lim(x->infinity) (3x^2 + 2)/(x^2 + 5)",
+                "3", "1", "0", "Infinity",
+                "A", 1, 3, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which functional group is characteristic of carbohydrates?",
-                "Hydroxyl",
-                "Amino",
-                "Phosphate",
-                "Carboxyl",
-                "A", 1, 5, "easy"));
+                "What type of discontinuity does f(x) = tan(x) have at x = pi/2?",
+                "Jump", "Removable", "Infinite", "Continuous",
+                "C", 1, 4, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which of these is a monosaccharide?",
-                "Starch",
-                "Glucose",
-                "Cellulose",
-                "Glycogen",
+                "Find: lim(x->0) (1 - cos x)/x^2",
+                "0", "1/2", "1", "Does not exist",
+                "B", 1, 5, "medium"));
+
+
+        unit1Questions.add(new Question(
+                "Evaluate: lim(x->infinity) (5x + 1)/(2x + 7)",
+                "0", "2.5", "Infinity", "Does not exist",
                 "B", 1, 6, "easy"));
 
+
         unit1Questions.add(new Question(
-                "Which type of macromolecule forms the main structure of cell membranes?",
-                "Proteins",
-                "Lipids",
-                "Nucleic acids",
-                "Carbohydrates",
+                "Which theorem guarantees a root exists for f(x)=x^3 - x -1 on [1,2]?",
+                "Mean Value Theorem", "Intermediate Value Theorem", "Fundamental Theorem of Calculus", "Squeeze Theorem",
                 "B", 1, 7, "medium"));
 
-        unit1Questions.add(new Question(
-                "Which of the following is true about hydrophilic molecules?",
-                "They repel water",
-                "They are nonpolar",
-                "They interact readily with water",
-                "They cannot dissolve in water",
-                "C", 1, 8, "easy"));
 
         unit1Questions.add(new Question(
-                "What kind of bond connects amino acids in a protein?",
-                "Peptide bond",
-                "Hydrogen bond",
-                "Ionic bond",
-                "Phosphodiester bond",
+                "Evaluate: lim(x->0) (e^x - 1)/x",
+                "0", "1", "Infinity", "Does not exist",
+                "B", 1, 8, "medium"));
+
+
+        unit1Questions.add(new Question(
+                "The function f(x) = |x|/x has what type of discontinuity at x=0?",
+                "Jump", "Removable", "Infinite", "Continuous",
                 "A", 1, 9, "medium"));
 
-        unit1Questions.add(new Question(
-                "Which macromolecule stores energy long-term in animals?",
-                "Carbohydrates",
-                "Lipids",
-                "Proteins",
-                "Nucleic acids",
-                "B", 1, 10, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following is true about saturated fats?",
-                "They have double bonds",
-                "They are solid at room temperature",
-                "They are hydrophilic",
-                "They are highly reactive",
-                "B", 1, 11, "easy"));
+                "If f(x) is continuous on [a,b], then f(c) exists for all c in [a,b].",
+                "True", "False", "Sometimes true", "Only if differentiable",
+                "A", 1, 10, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which of the following is an example of a disaccharide?",
-                "Glucose",
-                "Sucrose",
-                "Fructose",
-                "Glycogen",
-                "B", 1, 12, "easy"));
+                "Evaluate: lim(x->0^+) ln(x)",
+                "0", "Infinity", "-Infinity", "Does not exist",
+                "C", 1, 11, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which type of reaction joins monomers into polymers?",
-                "Hydrolysis",
-                "Dehydration synthesis",
-                "Oxidation",
-                "Reduction",
-                "B", 1, 13, "medium"));
+                "Find: lim(x->infinity) (7x^3 - x)/(2x^3 + 5)",
+                "7/2", "Infinity", "0", "Does not exist",
+                "A", 1, 12, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which nitrogenous base is found in RNA but not in DNA?",
-                "Thymine",
-                "Adenine",
-                "Uracil",
-                "Guanine",
-                "C", 1, 14, "easy"));
+                "If left-hand and right-hand limits are not equal at a point, the limit:",
+                "Exists", "Does not exist", "Is infinite", "Is zero",
+                "B", 1, 13, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which macromolecule contains a phosphate group in its monomers?",
-                "Protein",
-                "Carbohydrate",
-                "Nucleic acid",
-                "Lipid",
-                "C", 1, 15, "medium"));
+                "Evaluate: lim(x->0) (tan x)/x",
+                "1", "0", "Infinity", "Does not exist",
+                "A", 1, 14, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which property of water helps moderate Earth's climate?",
-                "High heat of vaporization",
-                "Low polarity",
-                "Low surface tension",
-                "Low specific heat",
-                "A", 1, 16, "medium"));
+                "Which of the following is required for continuity at x=c?",
+                "f(c) is defined", "lim f(x) as x->c exists", "lim f(x)=f(c)", "All of the above",
+                "D", 1, 15, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which level of protein structure involves interactions between R groups?",
-                "Primary",
-                "Secondary",
-                "Tertiary",
-                "Quaternary",
+                "The Squeeze Theorem is often used to evaluate limits of:",
+                "Polynomials", "Trigonometric ratios", "Rational functions", "Absolute value functions",
+                "B", 1, 16, "medium"));
+
+
+        unit1Questions.add(new Question(
+                "Evaluate: lim(x->0) (sin(3x))/(x)",
+                "0", "1", "3", "Does not exist",
                 "C", 1, 17, "medium"));
 
         unit1Questions.add(new Question(
-                "Which type of bond is formed between the phosphate of one nucleotide and the sugar of the next in DNA?",
-                "Glycosidic bond",
-                "Peptide bond",
-                "Phosphodiester bond",
-                "Hydrogen bond",
-                "C", 1, 18, "medium"));
+                "A function with a hole is said to have what kind of discontinuity?",
+                "Jump", "Infinite", "Removable", "Continuous",
+                "C", 1, 18, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which macromolecule catalyzes biochemical reactions?",
-                "Protein",
-                "Carbohydrate",
-                "Lipid",
-                "Nucleic acid",
+                "Evaluate: lim(x->0) (1 + 1/x)^x",
+                "1", "e", "0", "Does not exist",
                 "A", 1, 19, "hard"));
 
         unit1Questions.add(new Question(
-                "Which property of water allows it to move up plant roots and stems against gravity?",
-                "Cohesion and adhesion",
-                "High specific heat",
-                "Low density as a solid",
-                "Hydrophobic interactions",
-                "A", 1, 20, "medium"));
+                "Evaluate: lim(x->infinity) (2x^2 + 3x)/(x^2 + 1)",
+                "2", "1", "Infinity", "0",
+                "A", 1, 20, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which of the following is NOT a function of proteins?",
-                "Enzymatic catalysis",
-                "Structural support",
-                "Long-term energy storage",
-                "Signal transduction",
-                "C", 1, 21, "easy"));
+                "Find: lim(x->0) (sin(5x))/(x)",
+                "5", "1", "0", "Does not exist",
+                "A", 1, 21, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which monosaccharide is the primary energy source for cells?",
-                "Glucose",
-                "Fructose",
-                "Galactose",
-                "Ribose",
-                "A", 1, 22, "easy"));
+                "Determine the type of discontinuity for f(x)=1/(x^2 - 4) at x=2.",
+                "Removable", "Jump", "Infinite", "Continuous",
+                "C", 1, 22, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which macromolecule makes up the bulk of the cell membrane?",
-                "Carbohydrates",
-                "Lipids",
-                "Proteins",
-                "Nucleic acids",
+                "Evaluate: lim(x->0) (ln(1+x))/x",
+                "0", "1", "Infinity", "Does not exist",
                 "B", 1, 23, "medium"));
 
-        unit1Questions.add(new Question(
-                "What type of reaction breaks down polymers into monomers?",
-                "Dehydration synthesis",
-                "Hydrolysis",
-                "Oxidation",
-                "Condensation",
-                "B", 1, 24, "medium"));
 
         unit1Questions.add(new Question(
-                "Which functional group is characteristic of amino acids?",
-                "Carboxyl and amino",
-                "Hydroxyl",
-                "Phosphate",
-                "Carbonyl",
-                "A", 1, 25, "easy"));
+                "What is lim(x->0) (1 - cos(2x))/x^2?",
+                "1", "2", "0", "Does not exist",
+                "B", 1, 24, "hard"));
+
 
         unit1Questions.add(new Question(
-                "Which type of bond is formed between two amino acids?",
-                "Glycosidic bond",
-                "Peptide bond",
-                "Hydrogen bond",
-                "Ionic bond",
-                "B", 1, 26, "easy"));
+                "For f(x)=sqrt(x), is f continuous at x=0?",
+                "Yes", "No", "Only from the right", "Removable discontinuity",
+                "C", 1, 25, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which element is most abundant in living organisms?",
-                "Carbon",
-                "Nitrogen",
-                "Oxygen",
-                "Hydrogen",
-                "A", 1, 27, "easy"));
+                "Evaluate: lim(x->infinity) (x^2 + 1)/(3x^2 - 2)",
+                "1/3", "0", "Infinity", "Does not exist",
+                "A", 1, 26, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which property of water helps organisms regulate internal temperature?",
-                "High heat of vaporization",
-                "Low polarity",
-                "High density as a solid",
-                "Low specific heat",
-                "A", 1, 28, "medium"));
+                "Which function is continuous for all real x?",
+                "1/x", "tan(x)", "e^x", "sqrt(x)",
+                "C", 1, 27, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which type of macromolecule includes starch, glycogen, and cellulose?",
-                "Proteins",
-                "Lipids",
-                "Carbohydrates",
-                "Nucleic acids",
-                "C", 1, 29, "easy"));
+                "Evaluate: lim(x->pi/2^-) cos(x)",
+                "1", "0", "-1", "Does not exist",
+                "B", 1, 28, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which nucleic acid contains ribose sugar?",
-                "DNA",
-                "RNA",
-                "Both DNA and RNA",
-                "ATP",
-                "B", 1, 30, "medium"));
+                "A jump discontinuity occurs when:",
+                "Left and right limits differ", "f(x) undefined", "Limit is infinite", "Function is continuous",
+                "A", 1, 29, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which property of water contributes to surface tension?",
-                "Hydrogen bonding",
-                "Nonpolar covalent bonding",
-                "Ionic bonding",
-                "Van der Waals forces",
-                "A", 1, 31, "medium"));
+                "Find: lim(x->0) (tan(2x))/(x)",
+                "2", "0", "1", "Does not exist",
+                "A", 1, 30, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which of the following is an example of a polysaccharide?",
-                "Glucose",
-                "Fructose",
-                "Cellulose",
-                "Ribose",
-                "C", 1, 32, "easy"));
+                "Which theorem guarantees a maximum value exists on a closed interval?",
+                "Intermediate Value Theorem", "Extreme Value Theorem", "Mean Value Theorem", "Squeeze Theorem",
+                "B", 1, 31, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which type of reaction releases energy by breaking bonds?",
-                "Exergonic",
-                "Endergonic",
-                "Anabolic",
-                "Dehydration",
+                "Evaluate: lim(x->infinity) (ln(x))/x",
+                "0", "Infinity", "1", "Does not exist",
+                "A", 1, 32, "medium"));
+
+
+        unit1Questions.add(new Question(
+                "The function f(x)=sin(x)/x has a removable discontinuity at:",
+                "x=0", "x=pi", "x=infinity", "None",
                 "A", 1, 33, "medium"));
 
-        unit1Questions.add(new Question(
-                "Which macromolecule can function as enzymes?",
-                "Proteins",
-                "Lipids",
-                "Carbohydrates",
-                "Nucleic acids",
-                "A", 1, 34, "easy"));
 
         unit1Questions.add(new Question(
-                "Which property of water allows it to dissolve many substances?",
-                "Polarity",
-                "High specific heat",
-                "Cohesion",
-                "Hydrophobicity",
-                "A", 1, 35, "easy"));
+                "Evaluate: lim(x->0) (sqrt(1+x) - 1)/x",
+                "0", "1/2", "1", "Does not exist",
+                "B", 1, 34, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which macromolecule stores genetic information and directs protein synthesis?",
-                "Protein",
-                "Carbohydrate",
-                "Nucleic acid",
-                "Lipid",
-                "C", 1, 36, "medium"));
+                "The Intermediate Value Theorem requires which condition?",
+                "Differentiability", "Continuity", "Integrability", "Limit existence",
+                "B", 1, 35, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which type of bond stabilizes the secondary structure of a protein?",
-                "Ionic bond",
-                "Hydrogen bond",
-                "Peptide bond",
-                "Covalent bond",
-                "B", 1, 37, "medium"));
+                "Evaluate: lim(x->infinity) (x)/(sqrt(x^2+1))",
+                "0", "1", "Infinity", "Does not exist",
+                "B", 1, 36, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which macromolecule is primarily used for short-term energy storage?",
-                "Lipids",
-                "Proteins",
-                "Carbohydrates",
-                "Nucleic acids",
-                "C", 1, 38, "easy"));
+                "For f(x)=|x|, is f continuous at x=0?",
+                "Yes", "No", "Only from the right", "Removable discontinuity",
+                "A", 1, 37, "easy"));
+
 
         unit1Questions.add(new Question(
-                "Which property of water allows it to absorb large amounts of heat without large temperature changes?",
-                "High heat capacity",
-                "Low polarity",
-                "Cohesion",
-                "Adhesion",
-                "A", 1, 39, "medium"));
+                "Evaluate: lim(x->0) (sin^2(x))/x^2",
+                "1", "0", "Does not exist", "Infinity",
+                "A", 1, 38, "medium"));
+
 
         unit1Questions.add(new Question(
-                "Which of the following is a hydrophobic molecule?",
-                "Glucose",
-                "Sodium chloride",
-                "Fatty acid",
-                "ATP",
-                "C", 1, 40, "easy"));
+                "What is lim(x->infinity) (1 + 2/x)^x?",
+                "1", "e^2", "e", "Infinity",
+                "B", 1, 39, "hard"));
 
         unit1Questions.add(new Question(
-                "Which functional group is characteristic of sugars?",
-                "Amino group",
-                "Hydroxyl group",
-                "Carboxyl group",
-                "Phosphate group",
-                "B", 1, 41, "easy"));
+                "Evaluate: lim(x->0) (sin(4x))/(2x)",
+                "2", "4", "0", "Does not exist",
+                "A", 1, 40, "medium"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule has both a hydrophilic head and hydrophobic tail?",
-                "Protein",
-                "Lipid (phospholipid)",
-                "Carbohydrate",
-                "Nucleic acid",
+                "Which of the following functions has an infinite discontinuity at x=0?",
+                "1/x", "sin(x)", "e^x", "x^2",
+                "A", 1, 41, "easy"));
+
+        unit1Questions.add(new Question(
+                "Evaluate: lim(x->infinity) (2x^3 + x)/(5x^3 - 1)",
+                "0", "2/5", "Infinity", "Does not exist",
                 "B", 1, 42, "medium"));
 
         unit1Questions.add(new Question(
-                "Which reaction builds a polymer from monomers by removing water?",
-                "Hydrolysis",
-                "Dehydration synthesis",
-                "Exergonic reaction",
-                "Redox reaction",
-                "B", 1, 43, "medium"));
+                "The function f(x)=floor(x) has what type of discontinuity at integer values?",
+                "Jump", "Removable", "Infinite", "Continuous",
+                "A", 1, 43, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following is NOT a property of water?",
-                "Cohesion",
-                "High specific heat",
-                "Nonpolar molecule",
-                "Adhesion",
-                "C", 1, 44, "easy"));
+                "Evaluate: lim(x->0) (1 - cos(3x))/(x^2)",
+                "0", "3/2", "9/2", "Does not exist",
+                "B", 1, 44, "hard"));
 
         unit1Questions.add(new Question(
-                "Which element forms the backbone of organic molecules?",
-                "Oxygen",
-                "Nitrogen",
-                "Carbon",
-                "Hydrogen",
-                "C", 1, 45, "easy"));
+                "Evaluate: lim(x->infinity) (5x - 7)/(x + 2)",
+                "5", "1", "Infinity", "0",
+                "A", 1, 45, "easy"));
 
         unit1Questions.add(new Question(
-                "Which of the following best describes the role of an enzyme?",
-                "Provides energy for reactions",
-                "Speeds up reactions by lowering activation energy",
-                "Acts as a reactant",
-                "Changes the chemical equilibrium",
-                "B", 1, 46, "medium"));
+                "Which theorem states that if f is continuous on [a,b], then it takes on every value between f(a) and f(b)?",
+                "Mean Value Theorem", "Intermediate Value Theorem", "Extreme Value Theorem", "Squeeze Theorem",
+                "B", 1, 46, "easy"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule is primarily responsible for catalyzing reactions?",
-                "Protein",
-                "Carbohydrate",
-                "Lipid",
-                "Nucleic acid",
-                "A", 1, 47, "easy"));
+                "Evaluate: lim(x->0) (tan(5x))/(x)",
+                "0", "5", "1", "Infinity",
+                "B", 1, 47, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following is a polymer of nucleotides?",
-                "DNA",
-                "Glucose",
-                "Triglyceride",
-                "Protein",
+                "The function f(x)=ln(x) is continuous on:",
+                "(0, infinity)", "(-infinity, infinity)", "(-infinity,0)", "[0, infinity)",
                 "A", 1, 48, "easy"));
 
         unit1Questions.add(new Question(
-                "Which type of bond links monosaccharides together?",
-                "Peptide bond",
-                "Glycosidic bond",
-                "Phosphodiester bond",
-                "Hydrogen bond",
-                "B", 1, 49, "medium"));
+                "Evaluate: lim(x->infinity) (ln(x))/(x^2)",
+                "0", "Infinity", "1", "Does not exist",
+                "A", 1, 49, "medium"));
 
         unit1Questions.add(new Question(
-                "Which property of water is responsible for the formation of droplets?",
-                "Adhesion",
-                "Cohesion",
-                "High specific heat",
-                "Polarity",
-                "B", 1, 50, "medium"));
+                "A hole in a graph corresponds to which type of discontinuity?",
+                "Jump", "Infinite", "Removable", "Oscillating",
+                "C", 1, 50, "easy"));
 
         unit1Questions.add(new Question(
-                "Which of the following molecules is amphipathic?",
-                "Triglyceride",
-                "Phospholipid",
-                "Glucose",
-                "Fructose",
-                "B", 1, 51, "medium"));
+                "Evaluate: lim(x->0) (sin(x))/(1 - cos(x))",
+                "Infinity", "1", "0", "Does not exist",
+                "A", 1, 51, "hard"));
 
         unit1Questions.add(new Question(
-                "Which level of protein structure involves alpha-helices and beta-sheets?",
-                "Primary",
-                "Secondary",
-                "Tertiary",
-                "Quaternary",
-                "B", 1, 52, "medium"));
+                "Which of the following is true of all continuous functions on a closed interval?",
+                "They are bounded", "They have no maximum", "They are differentiable", "They are odd functions",
+                "A", 1, 52, "medium"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule is most diverse in structure and function?",
-                "Lipids",
-                "Carbohydrates",
-                "Proteins",
-                "Nucleic acids",
-                "C", 1, 53, "hard"));
+                "Evaluate: lim(x->0) (sqrt(1+4x) - 1)/(x)",
+                "2", "4", "0", "Does not exist",
+                "A", 1, 53, "medium"));
 
         unit1Questions.add(new Question(
-                "Which property of water allows insects to walk on its surface?",
-                "High specific heat",
-                "Cohesion and surface tension",
-                "Polarity",
-                "Adhesion",
+                "What type of discontinuity occurs for f(x)=1/(x^2) at x=0?",
+                "Jump", "Infinite", "Removable", "None",
                 "B", 1, 54, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following is true about enzymes?",
-                "They are consumed in the reaction",
-                "They change the free energy of the reaction",
-                "They lower the activation energy",
-                "They prevent reactions from occurring",
-                "C", 1, 55, "medium"));
+                "Evaluate: lim(x->infinity) (x + sin(x))/(x)",
+                "1", "Infinity", "0", "Does not exist",
+                "A", 1, 55, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following is a macromolecule primarily used for energy storage in plants?",
-                "Starch",
-                "Glycogen",
-                "Protein",
-                "DNA",
-                "A", 1, 56, "easy"));
+                "Evaluate: lim(x->0) (e^(2x) - 1)/(x)",
+                "0", "1", "2", "Infinity",
+                "C", 1, 56, "medium"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule contains nitrogen, carbon, hydrogen, and sometimes sulfur?",
-                "Protein",
-                "Carbohydrate",
-                "Lipid",
-                "Nucleic acid",
-                "A", 1, 57, "medium"));
+                "Which theorem can prove that a derivative exists between two points?",
+                "Intermediate Value Theorem", "Mean Value Theorem", "Extreme Value Theorem", "Squeeze Theorem",
+                "B", 1, 57, "medium"));
 
         unit1Questions.add(new Question(
-                "Which type of reaction absorbs energy from the environment?",
-                "Exergonic",
-                "Endergonic",
-                "Catabolic",
-                "Hydrolysis",
-                "B", 1, 58, "medium"));
+                "Evaluate: lim(x->0) (cos(x) - 1)/x",
+                "0", "-Infinity", "Does not exist", "0 from the left only",
+                "C", 1, 58, "hard"));
 
         unit1Questions.add(new Question(
-                "Which bond stabilizes tertiary protein structure through interactions between R groups?",
-                "Peptide bond",
-                "Hydrogen bond",
-                "Ionic and disulfide bonds",
-                "Phosphodiester bond",
+                "Evaluate: lim(x->infinity) (1 + 1/x)^(2x)",
+                "1", "e", "e^2", "Infinity",
                 "C", 1, 59, "hard"));
 
         unit1Questions.add(new Question(
-                "Which property of water allows it to resist temperature changes?",
-                "High specific heat",
-                "Low density as a solid",
-                "Cohesion",
-                "Hydrogen bonding",
+                "Evaluate: lim(x->0) (sin(6x))/(3x)",
+                "2", "6", "3", "Does not exist",
                 "A", 1, 60, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following is a storage polysaccharide in animals?",
-                "Cellulose",
-                "Starch",
-                "Glycogen",
-                "Chitin",
-                "C", 1, 61, "medium"));
+                "Which of the following is continuous everywhere?",
+                "1/x", "sin(x)", "tan(x)", "ln(x)",
+                "B", 1, 61, "easy"));
 
         unit1Questions.add(new Question(
-                "Which element is a key component of all organic molecules?",
-                "Sulfur",
-                "Carbon",
-                "Potassium",
-                "Calcium",
-                "B", 1, 62, "easy"));
+                "Evaluate: lim(x->infinity) (4x^2 + 1)/(2x^2 + 3)",
+                "2", "Infinity", "0", "Does not exist",
+                "A", 1, 62, "easy"));
 
         unit1Questions.add(new Question(
-                "Which type of reaction involves breaking bonds and releasing energy?",
-                "Exergonic",
-                "Endergonic",
-                "Dehydration synthesis",
-                "Hydrolysis",
-                "A", 1, 63, "medium"));
+                "The function f(x)=1/(x^2 - 9) has discontinuities at:",
+                "x=0", "x=3 and x=-3", "x=9", "No discontinuities",
+                "B", 1, 63, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following macromolecules is hydrophobic?",
-                "Carbohydrates",
-                "Lipids",
-                "Proteins",
-                "Nucleic acids",
-                "B", 1, 64, "easy"));
+                "Evaluate: lim(x->0) (1 - cos(4x))/(x^2)",
+                "0", "4", "8", "Does not exist",
+                "C", 1, 64, "hard"));
 
         unit1Questions.add(new Question(
-                "Which reaction breaks polymers into monomers using water?",
-                "Dehydration synthesis",
-                "Hydrolysis",
-                "Redox reaction",
-                "Condensation",
+                "Evaluate: lim(x->infinity) (5x + 2)/(sqrt(x^2+1))",
+                "0", "5", "Infinity", "Does not exist",
                 "B", 1, 65, "medium"));
 
         unit1Questions.add(new Question(
-                "Which nitrogenous base pairs with adenine in DNA?",
-                "Cytosine",
-                "Thymine",
-                "Guanine",
-                "Uracil",
-                "B", 1, 66, "easy"));
+                "Find: lim(x->0) (e^x - e^-x)/(2x)",
+                "0", "1", "2", "Infinity",
+                "B", 1, 66, "medium"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule is made of amino acids?",
-                "Protein",
-                "Carbohydrate",
-                "Lipid",
-                "Nucleic acid",
-                "A", 1, 67, "easy"));
+                "Which theorem ensures f(x) has both a max and min on [a,b] if continuous?",
+                "Intermediate Value Theorem", "Extreme Value Theorem", "Squeeze Theorem", "Mean Value Theorem",
+                "B", 1, 67, "medium"));
 
         unit1Questions.add(new Question(
-                "Which type of chemical bond forms between the hydrogen of one water molecule and the oxygen of another?",
-                "Covalent bond",
-                "Ionic bond",
-                "Hydrogen bond",
-                "Peptide bond",
-                "C", 1, 68, "medium"));
+                "Evaluate: lim(x->0) (tan(x))/(sin(x))",
+                "0", "1", "Infinity", "Does not exist",
+                "B", 1, 68, "easy"));
 
         unit1Questions.add(new Question(
-                "Which property of water helps transport nutrients in plants?",
-                "Cohesion and adhesion",
-                "Low specific heat",
-                "High vaporization",
-                "Nonpolarity",
-                "A", 1, 69, "medium"));
+                "What is lim(x->0) (ln(1+x^2))/(x^2)?",
+                "0", "1", "Infinity", "Does not exist",
+                "B", 1, 69, "medium"));
 
         unit1Questions.add(new Question(
-                "Which functional group is characteristic of nucleotides?",
-                "Phosphate group",
-                "Carboxyl group",
-                "Amino group",
-                "Hydroxyl group",
-                "A", 1, 70, "medium"));
+                "The function f(x)=|x| is continuous at x=0 but not differentiable there.",
+                "True", "False", "Sometimes", "Never",
+                "A", 1, 70, "easy"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule contains sugar, phosphate, and nitrogenous bases?",
-                "Protein",
-                "Carbohydrate",
-                "Nucleic acid",
-                "Lipid",
-                "C", 1, 71, "medium"));
+                "Evaluate: lim(x->0^+) (1/x)",
+                "0", "Infinity", "-Infinity", "Does not exist",
+                "B", 1, 71, "easy"));
 
         unit1Questions.add(new Question(
-                "Which type of lipid has a glycerol backbone with three fatty acids?",
-                "Phospholipid",
-                "Steroid",
-                "Triglyceride",
-                "Waxes",
-                "C", 1, 72, "easy"));
+                "Evaluate: lim(x->infinity) (ln(x))/(sqrt(x))",
+                "0", "Infinity", "1", "Does not exist",
+                "B", 1, 72, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following is true about hydrogen bonds in water?",
-                "They are strong covalent bonds",
-                "They give water a high heat capacity",
-                "They prevent cohesion",
-                "They break water molecules into ions",
-                "B", 1, 73, "medium"));
+                "Find: lim(x->0) (sin(2x))/(x)",
+                "0", "1", "2", "Does not exist",
+                "C", 1, 73, "medium"));
 
         unit1Questions.add(new Question(
-                "Which type of macromolecule includes enzymes?",
-                "Protein",
-                "Carbohydrate",
-                "Lipid",
-                "Nucleic acid",
-                "A", 1, 74, "easy"));
+                "Which discontinuity does f(x)=1/sin(x) have at x=pi?",
+                "Removable", "Jump", "Infinite", "None",
+                "C", 1, 74, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following is a function of nucleic acids?",
-                "Store energy",
-                "Catalyze reactions",
-                "Store and transmit genetic information",
-                "Form membranes",
-                "C", 1, 75, "medium"));
+                "Evaluate: lim(x->0) (sqrt(1+3x) - 1)/(x)",
+                "0", "3/2", "3", "Does not exist",
+                "B", 1, 75, "medium"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule is a major component of the cell wall in plants?",
-                "Starch",
-                "Cellulose",
-                "Glycogen",
-                "Cholesterol",
-                "B", 1, 76, "medium"));
+                "The Intermediate Value Theorem guarantees:",
+                "A solution between f(a) and f(b)", "A derivative exists", "Maximum value exists", "Integral exists",
+                "A", 1, 76, "easy"));
 
         unit1Questions.add(new Question(
-                "Which level of protein structure describes the overall 3D shape of a single polypeptide?",
-                "Primary",
-                "Secondary",
-                "Tertiary",
-                "Quaternary",
-                "C", 1, 77, "medium"));
+                "Evaluate: lim(x->infinity) (2x^3 + 1)/(5x^3 + 4)",
+                "0", "Infinity", "2/5", "Does not exist",
+                "C", 1, 77, "easy"));
 
         unit1Questions.add(new Question(
-                "Which reaction requires an input of energy to form chemical bonds?",
-                "Exergonic",
-                "Endergonic",
-                "Hydrolysis",
-                "Catabolic",
-                "B", 1, 78, "medium"));
+                "Evaluate: lim(x->0) (tan(3x))/(x)",
+                "3", "0", "Infinity", "Does not exist",
+                "A", 1, 78, "medium"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule forms channels, receptors, and pumps in cell membranes?",
-                "Carbohydrates",
-                "Lipids",
-                "Proteins",
-                "Nucleic acids",
-                "C", 1, 79, "hard"));
+                "Which of the following is NOT continuous everywhere?",
+                "cos(x)", "x^2", "ln(x)", "e^x",
+                "C", 1, 79, "easy"));
+        unit1Questions.add(new Question(
+                "Evaluate: lim(x->0) (sin(7x))/(x)",
+                "0", "1", "7", "Does not exist",
+                "C", 1, 80, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following describes the polarity of a water molecule?",
-                "Nonpolar",
-                "Polar with partial positive and negative charges",
-                "Ionic",
-                "Hydrophobic",
-                "B", 1, 80, "easy"));
+                "Which of the following has a jump discontinuity?",
+                "f(x)=|x|", "f(x)=floor(x)", "f(x)=1/x", "f(x)=tan(x)",
+                "B", 1, 81, "medium"));
 
         unit1Questions.add(new Question(
-                "Which type of lipid serves as a component of steroid hormones?",
-                "Phospholipid",
-                "Triglyceride",
-                "Cholesterol",
-                "Wax",
-                "C", 1, 81, "medium"));
-
-        unit1Questions.add(new Question(
-                "Which of the following is true about unsaturated fats?",
-                "They have no double bonds",
-                "They are solid at room temperature",
-                "They contain one or more double bonds",
-                "They are hydrophilic",
+                "Evaluate: lim(x->infinity) (2x^4 + 1)/(5x^4 - 3x)",
+                "0", "Infinity", "2/5", "Does not exist",
                 "C", 1, 82, "easy"));
 
         unit1Questions.add(new Question(
-                "Which functional group is present in all amino acids?",
-                "Amino and carboxyl",
-                "Hydroxyl",
-                "Phosphate",
-                "Sulfhydryl",
-                "A", 1, 83, "easy"));
+                "The function f(x)=ln(x) has which discontinuity at x=0?",
+                "Removable", "Jump", "Infinite", "None",
+                "C", 1, 83, "medium"));
 
         unit1Questions.add(new Question(
-                "Which reaction type is used to synthesize macromolecules?",
-                "Hydrolysis",
-                "Dehydration synthesis",
-                "Oxidation",
-                "Reduction",
-                "B", 1, 84, "medium"));
+                "Evaluate: lim(x->0) (1 - cos(5x))/(x^2)",
+                "0", "25/2", "5/2", "Does not exist",
+                "B", 1, 84, "hard"));
 
         unit1Questions.add(new Question(
-                "Which type of bond is broken during hydrolysis of a protein?",
-                "Peptide bond",
-                "Hydrogen bond",
-                "Phosphodiester bond",
-                "Glycosidic bond",
-                "A", 1, 85, "medium"));
+                "Evaluate: lim(x->infinity) (3x^2 + 4)/(sqrt(x^4+1))",
+                "0", "Infinity", "3", "Does not exist",
+                "C", 1, 85, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following macromolecules is primarily used for energy in cells?",
-                "Carbohydrates",
-                "Proteins",
-                "Lipids",
-                "Nucleic acids",
-                "A", 1, 86, "easy"));
+                "Find: lim(x->0) (e^(3x) - 1)/(x)",
+                "0", "1", "3", "Infinity",
+                "C", 1, 86, "medium"));
 
         unit1Questions.add(new Question(
-                "Which of the following best explains water’s high surface tension?",
-                "Hydrophobic interactions",
-                "Hydrogen bonding",
-                "Ionic bonds",
-                "Covalent bonds",
-                "B", 1, 87, "medium"));
+                "Which theorem guarantees at least one c in (a,b) such that f’(c) exists?",
+                "Mean Value Theorem", "Intermediate Value Theorem", "Extreme Value Theorem", "Squeeze Theorem",
+                "A", 1, 87, "medium"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule forms the template for RNA synthesis?",
-                "Protein",
-                "DNA",
-                "Carbohydrate",
-                "Lipid",
-                "B", 1, 88, "medium"));
+                "Evaluate: lim(x->0) (tan(2x))/(sin(2x))",
+                "0", "1", "2", "Does not exist",
+                "B", 1, 88, "easy"));
 
         unit1Questions.add(new Question(
-                "Which property of water allows it to moderate temperature in organisms?",
-                "Low specific heat",
-                "High specific heat",
-                "Cohesion",
-                "Hydrophobicity",
-                "B", 1, 89, "easy"));
+                "Evaluate: lim(x->0) (ln(1+5x))/(x)",
+                "0", "1", "5", "Does not exist",
+                "C", 1, 89, "medium"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule contains both phosphate groups and nitrogenous bases?",
-                "Protein",
-                "Nucleic acid",
-                "Carbohydrate",
-                "Lipid",
-                "B", 1, 90, "medium"));
+                "The function f(x)=|x-2| is continuous at x=2.",
+                "True", "False", "Only from left", "Only from right",
+                "A", 1, 90, "easy"));
 
         unit1Questions.add(new Question(
-                "Which reaction releases energy when bonds are broken?",
-                "Endergonic",
-                "Exergonic",
-                "Dehydration synthesis",
-                "Condensation",
-                "B", 1, 91, "medium"));
+                "Evaluate: lim(x->0^-) (1/x)",
+                "0", "Infinity", "-Infinity", "Does not exist",
+                "C", 1, 91, "easy"));
 
         unit1Questions.add(new Question(
-                "Which type of bond forms between complementary bases in DNA?",
-                "Peptide bond",
-                "Phosphodiester bond",
-                "Hydrogen bond",
-                "Glycosidic bond",
-                "C", 1, 92, "medium"));
+                "Evaluate: lim(x->infinity) (ln(x))/(x^3)",
+                "0", "Infinity", "1", "Does not exist",
+                "A", 1, 92, "medium"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule is hydrophobic and serves as long-term energy storage?",
-                "Carbohydrates",
-                "Proteins",
-                "Lipids",
-                "Nucleic acids",
-                "C", 1, 93, "medium"));
+                "Find: lim(x->0) (sin(4x))/(2x)",
+                "2", "4", "0", "Does not exist",
+                "A", 1, 93, "medium"));
 
         unit1Questions.add(new Question(
-                "Which property of water contributes to capillary action in plants?",
-                "Cohesion and adhesion",
-                "Low specific heat",
-                "High density as a solid",
-                "Nonpolarity",
-                "A", 1, 94, "medium"));
+                "Which discontinuity does f(x)=sec(x) have at x=pi/2?",
+                "Removable", "Jump", "Infinite", "None",
+                "C", 1, 94, "medium"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule provides structural support in plant cell walls?",
-                "Starch",
-                "Cellulose",
-                "Chitin",
-                "Glycogen",
-                "B", 1, 95, "medium"));
+                "Evaluate: lim(x->0) (sqrt(1+2x) - 1)/(x)",
+                "0", "1", "2", "Does not exist",
+                "C", 1, 95, "medium"));
 
         unit1Questions.add(new Question(
-                "Which type of reaction is anabolic and requires energy input?",
-                "Exergonic",
-                "Endergonic",
-                "Catabolic",
-                "Hydrolysis",
-                "B", 1, 96, "medium"));
+                "Which theorem is used to prove that sqrt(2) exists?",
+                "Mean Value Theorem", "Intermediate Value Theorem", "Squeeze Theorem", "Extreme Value Theorem",
+                "B", 1, 96, "easy"));
 
         unit1Questions.add(new Question(
-                "Which macromolecule’s primary function is catalysis of biochemical reactions?",
-                "Protein",
-                "Carbohydrate",
-                "Lipid",
-                "Nucleic acid",
-                "A", 1, 97, "hard"));
+                "Evaluate: lim(x->infinity) (x^3 + 1)/(4x^3 - 2)",
+                "0", "Infinity", "1/4", "Does not exist",
+                "C", 1, 97, "easy"));
 
         unit1Questions.add(new Question(
-                "Which level of protein structure results from interactions between multiple polypeptides?",
-                "Primary",
-                "Secondary",
-                "Tertiary",
-                "Quaternary",
-                "D", 1, 98, "hard"));
+                "Evaluate: lim(x->0) (tan(4x))/(x)",
+                "0", "1", "4", "Does not exist",
+                "C", 1, 98, "medium"));
 
         unit1Questions.add(new Question(
-                "Which reaction forms a covalent bond between nucleotides in nucleic acids?",
-                "Peptide bond formation",
-                "Glycosidic bond formation",
-                "Phosphodiester bond formation",
-                "Hydrogen bonding",
-                "C", 1, 99, "hard"));
+                "Which of the following is NOT continuous at x=0?",
+                "f(x)=x^2", "f(x)=cos(x)", "f(x)=|x|", "f(x)=1/x",
+                "D", 1, 99, "easy"));
 
-        // Update the total number of questions
+
         numUnit1Questions = unit1Questions.size();
         System.out.println(String.format("There are %d questions in unit 1", numUnit1Questions));
     }

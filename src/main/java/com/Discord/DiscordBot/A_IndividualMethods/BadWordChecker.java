@@ -2,7 +2,6 @@ package com.Discord.DiscordBot.A_IndividualMethods;
 
 import java.util.Arrays;
 
-// A GPT generated class(for the sole purpose of maximum efficiency). If anyone is reading this, I take 0 credit for making this/
 public class BadWordChecker {
     // Trie node optimized for ASCII characters
     private static class TrieNode {

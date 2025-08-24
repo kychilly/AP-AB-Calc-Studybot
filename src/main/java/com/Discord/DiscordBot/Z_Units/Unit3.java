@@ -11,805 +11,504 @@ public class Unit3 {
     public static void initializeUnit3Questions() {
 
         unit3Questions.add(new Question(
-                "Which principle states that alleles segregate during gamete formation?",
-                "Law of Independent Assortment",
-                "Law of Segregation",
-                "Law of Dominance",
-                "Law of Inheritance",
-                "B", 3, 2000, "easy"));
+                "Find the critical points of f(x)=x^3-3x^2+4.",
+                "x=0, x=2", "x=1, x=2", "x=0, x=1", "x=-1, x=1",
+                "C", 3, 2000, "medium"));
 
         unit3Questions.add(new Question(
-                "In a monohybrid cross of two heterozygotes (Aa x Aa), what is the expected genotypic ratio?",
-                "1:2:1",
-                "3:1",
-                "1:1",
-                "2:2",
-                "A", 3, 2001, "easy"));
+                "Determine intervals where f(x)=x^3-3x^2 is increasing.",
+                "(-∞,0)∪(2,∞)", "(0,2)", "(-∞,∞)", "(-∞,2)",
+                "A", 3, 2001, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of dominance results in a phenotype that is intermediate between two alleles?",
-                "Complete dominance",
-                "Incomplete dominance",
-                "Codominance",
-                "Recessive dominance",
-                "B", 3, 2002, "medium"));
+                "Find where f(x)=x^3-6x^2+9x is concave up.",
+                "x>1", "x<1", "x>3", "x<3",
+                "A", 3, 2002, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process produces four genetically unique haploid cells?",
-                "Mitosis",
-                "Meiosis",
-                "Binary fission",
-                "DNA replication",
-                "B", 3, 2003, "easy"));
+                "Determine the local maximum of f(x)=2x^3-9x^2+12x.",
+                "x=1", "x=2", "x=3", "x=0",
+                "A", 3, 2003, "medium"));
 
         unit3Questions.add(new Question(
-                "Which enzyme unwinds the DNA double helix during replication?",
-                "DNA polymerase",
-                "Helicase",
-                "Ligase",
-                "Primase",
-                "B", 3, 2004, "medium"));
+                "The derivative test shows f(x)=x^4-4x^3 has a local minimum at:",
+                "x=3", "x=0", "x=2", "x=1",
+                "C", 3, 2004, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of RNA carries amino acids to the ribosome during translation?",
-                "mRNA",
-                "tRNA",
-                "rRNA",
-                "snRNA",
-                "B", 3, 2005, "easy"));
+                "Find inflection points of f(x)=x^4-4x^3.",
+                "x=0 and x=3", "x=1 and x=2", "x=2 only", "x=0 only",
+                "B", 3, 2005, "medium"));
 
         unit3Questions.add(new Question(
-                "Which genetic cross illustrates a dihybrid cross?",
-                "Aa x Aa",
-                "AaBb x AaBb",
-                "AA x aa",
-                "AB x AB",
-                "B", 3, 2006, "medium"));
+                "Find f'(x) of f(x)=x^2*sin(x) to locate critical points.",
+                "2x*sin(x)+x^2*cos(x)", "2x*cos(x)+x^2*sin(x)", "sin(x)+x^2*cos(x)", "2x*sin(x)-x^2*cos(x)",
+                "A", 3, 2006, "hard"));
 
         unit3Questions.add(new Question(
-                "Which principle explains that genes for different traits segregate independently of one another?",
-                "Law of Segregation",
-                "Law of Independent Assortment",
-                "Law of Dominance",
-                "Law of Probability",
-                "B", 3, 2007, "medium"));
+                "Find absolute maximum of f(x)=x^3-3x^2+1 on [0,3].",
+                "f(0)=1", "f(1)=-1", "f(3)=1", "f(2)=-1",
+                "C", 3, 2007, "hard"));
 
         unit3Questions.add(new Question(
-                "Which mutation changes a single nucleotide in a DNA sequence?",
-                "Frameshift mutation",
-                "Point mutation",
-                "Nonsense mutation",
-                "Silent mutation",
-                "B", 3, 2008, "easy"));
+                "The function f(x)=x^3-12x+1 has increasing intervals:",
+                "x<-2 or x>2", "-2<x<2", "x>0", "x<0",
+                "A", 3, 2008, "medium"));
 
         unit3Questions.add(new Question(
-                "Which codon signals the start of translation?",
-                "UAA",
-                "AUG",
-                "UGA",
-                "AAA",
-                "B", 3, 2009, "easy"));
+                "Determine concavity of f(x)=x^4-4x^2.",
+                "Concave up x<-1 and x>1", "Concave up x>-1", "Concave down x<-1 and x>1", "Concave up all x",
+                "A", 3, 2009, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of RNA forms the core of the ribosome?",
-                "tRNA",
-                "mRNA",
-                "rRNA",
-                "snRNA",
-                "C", 3, 2010, "medium"));
+                "Solve related rates: If x^2+y^2=25 and dx/dt=2, find dy/dt at (3,4).",
+                "-3/4", "3/4", "4/3", "-4/3",
+                "D", 3, 2010, "hard"));
 
         unit3Questions.add(new Question(
-                "Which process converts DNA into RNA?",
-                "Translation",
-                "Transcription",
-                "Replication",
-                "Mutation",
-                "B", 3, 2011, "easy"));
+                "Find critical points of f(x)=ln(x^2-1).",
+                "x=±√2", "x=±1", "x=0", "x=1",
+                "B", 3, 2011, "medium"));
 
         unit3Questions.add(new Question(
-                "Which phase of meiosis separates homologous chromosomes?",
-                "Anaphase I",
-                "Anaphase II",
-                "Metaphase I",
-                "Prophase II",
-                "A", 3, 2012, "medium"));
+                "Use first derivative test for f(x)=x^3-3x to classify x=1.",
+                "Local max", "Local min", "Neither", "Saddle point",
+                "B", 3, 2012, "medium"));
 
         unit3Questions.add(new Question(
-                "Which is a test cross used to determine?",
-                "Genotype of an organism",
-                "Phenotype of an organism",
-                "Allele frequency",
-                "Probability of independent assortment",
-                "A", 3, 2013, "medium"));
+                "Mean Value Theorem guarantees f(x)=x^2 on [0,2]:",
+                "f'(c)=2", "f'(c)=1", "f'(c)=2x", "f'(c)=4",
+                "A", 3, 2013, "easy"));
 
         unit3Questions.add(new Question(
-                "Which term describes when both alleles in a heterozygote are fully expressed?",
-                "Incomplete dominance",
-                "Codominance",
-                "Complete dominance",
-                "Recessive expression",
-                "B", 3, 2014, "medium"));
+                "Determine increasing/decreasing intervals for f(x)=x^4-4x^3.",
+                "Increasing x>3", "Decreasing x<0", "Increasing 0<x<3", "Decreasing 0<x<3",
+                "C", 3, 2014, "medium"));
 
         unit3Questions.add(new Question(
-                "Which enzyme joins Okazaki fragments during DNA replication?",
-                "Ligase",
-                "Helicase",
-                "Polymerase",
-                "Primase",
-                "A", 3, 2015, "medium"));
+                "Find local maxima/minima of f(x)=x^3-6x^2+8.",
+                "Local max at x=0, min at x=4", "Local max at x=2, min at x=0", "Local max at x=1, min at x=3", "No extrema",
+                "C", 3, 2015, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of mutation results in a premature stop codon?",
-                "Missense mutation",
-                "Nonsense mutation",
-                "Silent mutation",
-                "Frameshift mutation",
-                "B", 3, 2016, "hard"));
+                "Find f''(x) for f(x)=x^3-3x^2+2x to locate concavity.",
+                "6x-6", "3x^2-6x", "6x+6", "2x-6",
+                "A", 3, 2016, "medium"));
 
         unit3Questions.add(new Question(
-                "Which cross would produce a 9:3:3:1 phenotypic ratio?",
-                "Monohybrid cross of heterozygotes",
-                "Dihybrid cross of heterozygotes",
-                "Test cross of homozygous recessive",
-                "Cross of homozygous dominant with homozygous recessive",
-                "B", 3, 2017, "medium"));
+                "Optimization: Maximize f(x)=-x^2+4x on [0,5].",
+                "x=2", "x=0", "x=4", "x=5",
+                "A", 3, 2017, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process ensures genetic variation by exchanging DNA segments between homologous chromosomes?",
-                "Independent assortment",
-                "Crossing over",
-                "Random fertilization",
-                "Segregation",
-                "B", 3, 2018, "medium"));
+                "Determine intervals of concavity for f(x)=x^3-3x^2+2.",
+                "Concave up x>1, concave down x<1", "Concave up x<1", "Concave down x>1", "Concave up all x",
+                "A", 3, 2018, "medium"));
 
         unit3Questions.add(new Question(
-                "Which molecule carries the genetic code from DNA to the ribosome?",
-                "tRNA",
-                "mRNA",
-                "rRNA",
-                "DNA",
-                "B", 3, 2019, "easy"));
-
+                "Find critical points of f(x)=x^4-4x^2+1.",
+                "x=0, x=±1", "x=1 only", "x=±2", "x=0, x=2",
+                "A", 3, 2019, "medium"));
+        unit3Questions.add(new Question(
+                "Find the absolute maximum of f(x)=x^3-6x^2+9x on [0,4].",
+                "f(0)=0", "f(2)=4", "f(3)=0", "f(4)=16",
+                "D", 3, 2020, "hard"));
 
         unit3Questions.add(new Question(
-                "Which type of dominance results in both alleles being expressed equally in a heterozygote?",
-                "Incomplete dominance",
-                "Codominance",
-                "Complete dominance",
-                "Recessive expression",
-                "B", 3, 2020, "medium"));
+                "Determine where f(x)=x^3-3x+1 is increasing.",
+                "x<-1 or x>1", "-1<x<1", "x>0", "x<0",
+                "B", 3, 2021, "medium"));
 
         unit3Questions.add(new Question(
-                "Which molecule provides the energy for polymerization of nucleotides during DNA replication?",
-                "dNTPs",
-                "ATP",
-                "GTP",
-                "NADH",
-                "A", 3, 2021, "medium"));
+                "Find the inflection points of f(x)=x^4-4x^3+2.",
+                "x=0 and x=2", "x=1 and x=3", "x=0 only", "x=2 only",
+                "A", 3, 2022, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of RNA carries the anticodon?",
-                "mRNA",
-                "tRNA",
-                "rRNA",
-                "snRNA",
-                "B", 3, 2022, "easy"));
+                "Critical points of f(x)=x^3-9x^2+24x are:",
+                "x=0, x=4", "x=0, x=2", "x=3, x=4", "x=1, x=2",
+                "B", 3, 2023, "medium"));
 
         unit3Questions.add(new Question(
-                "Which enzyme synthesizes RNA primers during DNA replication?",
-                "Helicase",
-                "DNA polymerase",
-                "Primase",
-                "Ligase",
-                "C", 3, 2023, "medium"));
+                "Find intervals where f(x)=x^3-3x^2+5 is concave down.",
+                "x<1", "x>1", "x<0", "x>0",
+                "A", 3, 2024, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process ensures that each gamete receives only one allele of a gene?",
-                "Independent assortment",
-                "Segregation",
-                "Crossing over",
-                "Replication",
-                "B", 3, 2024, "easy"));
-
-        unit3Questions.add(new Question(
-                "Which of the following describes a frameshift mutation?",
-                "A single nucleotide substitution",
-                "Insertion or deletion changing the reading frame",
-                "Mutation producing a premature stop codon",
-                "Silent mutation with no effect",
+                "Determine local maximum of f(x)=x^4-4x^3+6.",
+                "x=0", "x=1", "x=2", "x=3",
                 "B", 3, 2025, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of mutation does NOT change the amino acid sequence?",
-                "Missense mutation",
-                "Nonsense mutation",
-                "Silent mutation",
-                "Frameshift mutation",
-                "C", 3, 2026, "easy"));
+                "Find f'(x) for f(x)=x*ln(x) to locate critical points.",
+                "ln(x)+1", "1/x", "x*ln(x)", "ln(x)-1",
+                "A", 3, 2026, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of RNA is a structural component of the ribosome?",
-                "tRNA",
-                "mRNA",
-                "rRNA",
-                "snRNA",
-                "C", 3, 2027, "medium"));
+                "Use the first derivative test for f(x)=x^3-3x to classify x=-1.",
+                "Local max", "Local min", "Neither", "Saddle point",
+                "A", 3, 2027, "medium"));
 
         unit3Questions.add(new Question(
-                "Which phase of meiosis separates sister chromatids?",
-                "Anaphase I",
-                "Anaphase II",
-                "Metaphase I",
-                "Telophase I",
-                "B", 3, 2028, "medium"));
+                "Find critical points of f(x)=sin(x)+cos(2x).",
+                "x=π/3, 5π/3", "x=π/4, 3π/4", "x=0, π", "x=π/2",
+                "A", 3, 2028, "hard"));
 
         unit3Questions.add(new Question(
-                "Which type of cross can determine the genotype of an organism with a dominant phenotype?",
-                "Test cross",
-                "Monohybrid cross",
-                "Dihybrid cross",
-                "Self-cross",
+                "Determine increasing intervals of f(x)=x^4-8x^2+10.",
+                "x<-2 or x>2", "-2<x<2", "x>0", "x<0",
                 "A", 3, 2029, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process increases genetic variation by recombining alleles during meiosis?",
-                "Segregation",
-                "Independent assortment",
-                "Crossing over",
-                "Replication",
-                "C", 3, 2030, "medium"));
+                "Find the second derivative of f(x)=x^3-6x^2+9x to analyze concavity.",
+                "6x-12", "3x^2-12x", "6x+12", "2x-12",
+                "A", 3, 2030, "medium"));
 
         unit3Questions.add(new Question(
-                "Which term describes two alleles that are different in a heterozygote?",
-                "Homozygous",
-                "Heterozygous",
-                "Dominant",
-                "Recessive",
-                "B", 3, 2031, "easy"));
+                "Optimization: Maximize f(x)=-2x^2+8x+3 on [0,5].",
+                "x=2", "x=0", "x=5", "x=3",
+                "A", 3, 2031, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of cross produces offspring with a 1:1 phenotypic ratio?",
-                "Monohybrid cross of heterozygote and homozygous recessive",
-                "Monohybrid cross of two heterozygotes",
-                "Dihybrid cross of heterozygotes",
-                "Cross of two homozygous dominants",
+                "Find intervals where f(x)=x^3-3x^2+2 is concave up.",
+                "x>1", "x<1", "x>0", "x<0",
                 "A", 3, 2032, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of chromosomal mutation involves the movement of a segment to a nonhomologous chromosome?",
-                "Deletion",
-                "Duplication",
-                "Translocation",
-                "Inversion",
-                "C", 3, 2033, "hard"));
+                "Critical points of f(x)=x^4-4x^2+3 are:",
+                "x=0, x=±1", "x=1 only", "x=±2", "x=0, x=2",
+                "A", 3, 2033, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of RNA contains codons that are read by the ribosome?",
-                "tRNA",
-                "mRNA",
-                "rRNA",
-                "snRNA",
-                "B", 3, 2034, "easy"));
+                "Determine absolute minimum of f(x)=x^3-3x^2+1 on [-1,3].",
+                "f(-1)=-3", "f(0)=1", "f(1)=-1", "f(3)=7",
+                "C", 3, 2034, "hard"));
 
         unit3Questions.add(new Question(
-                "Which type of mutation results in a codon coding for a different amino acid?",
-                "Missense mutation",
-                "Nonsense mutation",
-                "Silent mutation",
-                "Frameshift mutation",
-                "A", 3, 2035, "medium"));
+                "Related rates: A balloon rises at 3 ft/s. Find rate of distance from point 4 ft away at 2 ft height.",
+                "√5 ft/s", "2 ft/s", "3 ft/s", "5 ft/s",
+                "A", 3, 2035, "hard"));
 
         unit3Questions.add(new Question(
-                "Which phase of meiosis increases genetic variation through independent assortment?",
-                "Prophase I",
-                "Metaphase I",
-                "Anaphase I",
-                "Telophase II",
-                "B", 3, 2036, "medium"));
+                "Find critical points for f(x)=e^x-2x.",
+                "x=0", "x=1", "x=-1", "x=2",
+                "A", 3, 2036, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of dominance shows an intermediate phenotype in heterozygotes?",
-                "Codominance",
-                "Incomplete dominance",
-                "Complete dominance",
-                "Recessive dominance",
-                "B", 3, 2037, "medium"));
+                "Determine intervals of decrease for f(x)=x^3-3x^2+2.",
+                "0<x<2", "x<0", "x>2", "All x",
+                "A", 3, 2037, "medium"));
 
         unit3Questions.add(new Question(
-                "Which enzyme adds complementary nucleotides to the template strand during DNA replication?",
-                "Helicase",
-                "Ligase",
-                "DNA polymerase",
-                "Primase",
-                "C", 3, 2038, "medium"));
+                "Find f''(x) of f(x)=x^4-4x^3+6x^2 to determine concavity.",
+                "12x^2-24x+12", "4x^3-12x^2+12", "12x^2-12x+12", "24x^2-24x+12",
+                "A", 3, 2038, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of genetic cross involves two traits at once?",
-                "Monohybrid cross",
-                "Dihybrid cross",
-                "Test cross",
-                "Backcross",
-                "B", 3, 2039, "medium"));
+                "Optimization: Minimize f(x)=x^2-6x+9 on [0,5].",
+                "x=3", "x=0", "x=5", "x=2",
+                "A", 3, 2039, "medium"));
 
         unit3Questions.add(new Question(
-                "Which enzyme proofreads newly synthesized DNA and corrects errors?",
-                "Ligase",
-                "DNA polymerase",
-                "Helicase",
-                "Primase",
-                "B", 3, 2040, "medium"));
+                "Find the local maxima of f(x)=2x^3-9x^2+12x+1.",
+                "x=1", "x=2", "x=3", "x=0",
+                "A", 3, 2040, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of chromosomal mutation results in a repeated segment?",
-                "Deletion",
-                "Duplication",
-                "Translocation",
-                "Inversion",
-                "B", 3, 2041, "medium"));
+                "Determine intervals of concave down for f(x)=x^3-6x^2+9x+2.",
+                "x<1", "x>1", "x<0", "x>0",
+                "A", 3, 2041, "medium"));
 
         unit3Questions.add(new Question(
-                "Which genetic cross produces offspring all with the dominant phenotype if one parent is homozygous dominant?",
-                "Monohybrid cross",
-                "Dihybrid cross",
-                "Test cross",
-                "Cross of heterozygotes",
-                "A", 3, 2042, "easy"));
+                "Critical points of f(x)=x^3-3x^2+4 are:",
+                "x=0, x=2", "x=1, x=2", "x=0, x=1", "x=-1, x=1",
+                "C", 3, 2042, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process removes introns from pre-mRNA?",
-                "Translation",
-                "Splicing",
-                "Replication",
-                "Transcription",
-                "B", 3, 2043, "medium"));
+                "Find f''(x) for f(x)=x^4-4x^3+6x^2-2.",
+                "12x^2-24x+12", "4x^3-12x^2+12", "12x^2-12x+12", "24x^2-24x+12",
+                "A", 3, 2043, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of mutation shifts the reading frame of mRNA?",
-                "Missense mutation",
-                "Nonsense mutation",
-                "Frameshift mutation",
-                "Silent mutation",
-                "C", 3, 2044, "medium"));
+                "Related rates: A ladder 10 ft long slides down a wall at 2 ft/s. Find dx/dt when bottom is 6 ft from wall.",
+                "3/2 ft/s", "4/3 ft/s", "1 ft/s", "2 ft/s",
+                "B", 3, 2044, "hard"));
 
         unit3Questions.add(new Question(
-                "Which structure carries amino acids to the growing polypeptide chain?",
-                "mRNA",
-                "tRNA",
-                "rRNA",
-                "snRNA",
-                "B", 3, 2045, "easy"));
+                "Find absolute minimum of f(x)=x^3-3x^2+5 on [0,3].",
+                "f(0)=5", "f(1)=3", "f(3)=11", "f(2)=-1",
+                "D", 3, 2045, "hard"));
 
         unit3Questions.add(new Question(
-                "Which event occurs during prophase I of meiosis?",
-                "Sister chromatids separate",
-                "Homologous chromosomes pair and crossing over occurs",
-                "Spindle fibers disassemble",
-                "Cytokinesis occurs",
-                "B", 3, 2046, "medium"));
+                "Determine intervals of increase for f(x)=x^4-8x^2+16.",
+                "x<-2 or x>2", "-2<x<2", "x>0", "x<0",
+                "A", 3, 2046, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of inheritance shows multiple alleles influencing a single trait?",
-                "Polygenic inheritance",
-                "Incomplete dominance",
-                "Codominance",
-                "Single-gene inheritance",
-                "A", 3, 2047, "hard"));
+                "Find inflection points of f(x)=x^3-3x^2+2x.",
+                "x=0, x=1", "x=1 only", "x=-1", "x=2 only",
+                "A", 3, 2047, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of mutation results in a premature stop codon?",
-                "Missense mutation",
-                "Nonsense mutation",
-                "Frameshift mutation",
-                "Silent mutation",
+                "Use the first derivative test for f(x)=x^3-6x^2+9x to classify x=1.",
+                "Local max", "Local min", "Neither", "Saddle point",
                 "B", 3, 2048, "medium"));
 
         unit3Questions.add(new Question(
-                "Which genetic term describes two identical alleles for a trait?",
-                "Homozygous",
-                "Heterozygous",
-                "Dominant",
-                "Recessive",
-                "A", 3, 2049, "easy"));
+                "Optimization: Maximize f(x)=-x^2+6x-5 on [0,5].",
+                "x=3", "x=0", "x=5", "x=2",
+                "A", 3, 2049, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process increases variation by shuffling maternal and paternal chromosomes?",
-                "Independent assortment",
-                "Segregation",
-                "Crossing over",
-                "Replication",
-                "A", 3, 2050, "medium"));
+                "Find critical points for f(x)=ln(x)-x^2.",
+                "x=1/√2", "x=√2", "x=0", "x=2",
+                "A", 3, 2050, "hard"));
 
         unit3Questions.add(new Question(
-                "Which enzyme catalyzes the formation of phosphodiester bonds in DNA?",
-                "Ligase",
-                "Primase",
-                "Helicase",
-                "DNA polymerase",
-                "A", 3, 2051, "medium"));
+                "Determine intervals of decrease for f(x)=x^3-9x+5.",
+                "-√3<x<√3", "x<-√3 or x>√3", "x>0", "x<0",
+                "B", 3, 2051, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of RNA is translated into a protein?",
-                "mRNA",
-                "tRNA",
-                "rRNA",
-                "snRNA",
-                "A", 3, 2052, "easy"));
+                "Find f''(x) for f(x)=x^4-8x^3+18x^2-5.",
+                "12x^2-48x+36", "4x^3-24x^2+36", "12x^2-24x+18", "24x^2-48x+36",
+                "A", 3, 2052, "medium"));
 
         unit3Questions.add(new Question(
-                "Which genetic cross is used to reveal the genotype of an organism showing the dominant phenotype?",
-                "Test cross",
-                "Monohybrid cross",
-                "Dihybrid cross",
-                "Backcross",
+                "Critical points of f(x)=e^x-3x are:",
+                "x=ln(3)", "x=0", "x=1", "x=-1",
                 "A", 3, 2053, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of inheritance pattern shows both alleles expressed equally?",
-                "Incomplete dominance",
-                "Codominance",
-                "Complete dominance",
-                "Recessive expression",
-                "B", 3, 2054, "medium"));
+                "Determine intervals of concave up for f(x)=x^3-12x^2+36x-5.",
+                "x>2", "x<2", "x>0", "x<0",
+                "A", 3, 2054, "medium"));
 
         unit3Questions.add(new Question(
-                "Which phase of meiosis separates homologous chromosomes into different cells?",
-                "Anaphase I",
-                "Anaphase II",
-                "Metaphase I",
-                "Prophase II",
-                "A", 3, 2055, "medium"));
+                "Find local minimum of f(x)=2x^3-12x^2+18x.",
+                "x=1", "x=2", "x=3", "x=0",
+                "B", 3, 2055, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process produces genetically identical gametes?",
-                "Meiosis",
-                "Mitosis",
-                "Binary fission",
-                "Crossing over",
-                "B", 3, 2056, "easy"));
+                "Related rates: A cone fills at 3 m^3/min. Find dh/dt when h=2 m, radius 1 m.",
+                "1.5 m/min", "3 m/min", "2 m/min", "0.5 m/min",
+                "D", 3, 2056, "hard"));
 
         unit3Questions.add(new Question(
-                "Which mutation type involves insertion or deletion of nucleotides not in multiples of three?",
-                "Frameshift mutation",
-                "Missense mutation",
-                "Nonsense mutation",
-                "Silent mutation",
-                "A", 3, 2057, "hard"));
+                "Determine absolute maximum of f(x)=x^3-6x^2+9x+1 on [0,3].",
+                "f(0)=1", "f(1)=4", "f(2)=1", "f(3)=1",
+                "B", 3, 2057, "hard"));
 
         unit3Questions.add(new Question(
-                "Which type of cross examines two traits simultaneously?",
-                "Monohybrid cross",
-                "Dihybrid cross",
-                "Test cross",
-                "Backcross",
-                "B", 3, 2058, "medium"));
+                "Find inflection points of f(x)=x^4-4x^3+6x^2.",
+                "x=1, x=2", "x=0, x=3", "x=1 only", "x=2 only",
+                "A", 3, 2058, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of mutation does not change the amino acid sequence of a protein?",
-                "Silent mutation",
-                "Missense mutation",
-                "Nonsense mutation",
-                "Frameshift mutation",
-                "A", 3, 2059, "easy"));
+                "Determine intervals of decrease for f(x)=x^4-8x^2+16.",
+                "-2<x<2", "x<-2 or x>2", "x>0", "x<0",
+                "A", 3, 2059, "medium"));
 
         unit3Questions.add(new Question(
-                "Which phase of meiosis results in four haploid cells?",
-                "Telophase I",
-                "Telophase II",
-                "Anaphase I",
-                "Anaphase II",
+                "Find the critical points of f(x)=x^3-9x^2+24x+5.",
+                "x=0, x=4", "x=2, x=4", "x=1, x=3", "x=2 only",
                 "B", 3, 2060, "medium"));
 
         unit3Questions.add(new Question(
-                "Which term describes a heterozygote showing an intermediate phenotype?",
-                "Complete dominance",
-                "Codominance",
-                "Incomplete dominance",
-                "Recessive",
-                "C", 3, 2061, "medium"));
+                "Determine where f(x)=x^3-3x^2+6 is concave up.",
+                "x>1", "x<1", "x>0", "x<0",
+                "A", 3, 2061, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of RNA interacts with mRNA codons to bring the correct amino acid?",
-                "mRNA",
-                "tRNA",
-                "rRNA",
-                "snRNA",
-                "B", 3, 2062, "easy"));
+                "Use the first derivative test for f(x)=x^3-6x^2+8x to classify x=2.",
+                "Local max", "Local min", "Neither", "Saddle point",
+                "B", 3, 2062, "medium"));
 
         unit3Questions.add(new Question(
-                "Which chromosomal mutation reverses a segment of a chromosome?",
-                "Deletion",
-                "Inversion",
-                "Translocation",
-                "Duplication",
-                "B", 3, 2063, "medium"));
+                "Find f''(x) for f(x)=x^4-8x^3+12x^2 to determine concavity.",
+                "12x^2-48x+24", "4x^3-24x^2+24", "12x^2-24x+12", "24x^2-48x+24",
+                "A", 3, 2063, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process synthesizes a complementary RNA strand from a DNA template?",
-                "Translation",
-                "Transcription",
-                "Replication",
-                "Splicing",
-                "B", 3, 2064, "easy"));
+                "Optimization: Maximize f(x)=-x^2+10x-15 on [0,10].",
+                "x=5", "x=0", "x=10", "x=2",
+                "A", 3, 2064, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of allele is expressed only when homozygous?",
-                "Dominant",
-                "Recessive",
-                "Codominant",
-                "Incomplete",
-                "B", 3, 2065, "easy"));
+                "Determine intervals of decrease for f(x)=x^3-12x^2+36x-5.",
+                "x<1 or x>3", "1<x<3", "x>0", "x<0",
+                "B", 3, 2065, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process separates homologous chromosomes during meiosis I?",
-                "Anaphase II",
-                "Anaphase I",
-                "Metaphase I",
-                "Prophase II",
-                "B", 3, 2066, "medium"));
+                "Find the local maxima of f(x)=3x^3-18x^2+24x+1.",
+                "x=1", "x=2", "x=3", "x=0",
+                "A", 3, 2066, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process contributes to genetic variation by exchanging DNA between homologous chromosomes?",
-                "Independent assortment",
-                "Segregation",
-                "Crossing over",
-                "Replication",
-                "C", 3, 2067, "medium"));
+                "Find inflection points of f(x)=x^3-6x^2+9x.",
+                "x=1, x=3", "x=0, x=2", "x=1 only", "x=2 only",
+                "B", 3, 2067, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of RNA forms peptide bonds between amino acids?",
-                "tRNA",
-                "mRNA",
-                "rRNA",
-                "snRNA",
-                "C", 3, 2068, "medium"));
+                "Determine absolute maximum of f(x)=x^3-9x^2+24x+5 on [0,5].",
+                "f(0)=5", "f(2)=13", "f(4)=5", "f(5)=10",
+                "B", 3, 2068, "hard"));
 
         unit3Questions.add(new Question(
-                "Which type of mutation introduces a stop codon prematurely?",
-                "Missense",
-                "Nonsense",
-                "Silent",
-                "Frameshift",
-                "B", 3, 2069, "medium"));
+                "Find critical points for f(x)=ln(x)-x^2+4.",
+                "x=1/√2", "x=√2", "x=0", "x=2",
+                "A", 3, 2069, "hard"));
 
         unit3Questions.add(new Question(
-                "Which phase of meiosis aligns homologous chromosomes at the cell equator?",
-                "Metaphase I",
-                "Metaphase II",
-                "Prophase I",
-                "Telophase II",
-                "A", 3, 2070, "medium"));
+                "Determine increasing intervals for f(x)=x^4-4x^3+6x^2-1.",
+                "x<1 or x>3", "1<x<3", "x>0", "x<0",
+                "B", 3, 2070, "medium"));
 
         unit3Questions.add(new Question(
-                "Which enzyme joins Okazaki fragments on the lagging strand during DNA replication?",
-                "Helicase",
-                "Ligase",
-                "DNA polymerase",
-                "Primase",
-                "B", 3, 2071, "medium"));
+                "Find f''(x) of f(x)=2x^3-12x^2+18x to determine concavity.",
+                "12x-24", "6x-12", "12x-12", "24x-24",
+                "A", 3, 2071, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of cross produces offspring with a 3:1 phenotypic ratio?",
-                "Monohybrid cross of heterozygotes",
-                "Dihybrid cross",
-                "Test cross",
-                "Backcross",
+                "Optimization: Minimize f(x)=x^2-8x+15 on [0,6].",
+                "x=4", "x=0", "x=6", "x=2",
                 "A", 3, 2072, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of genetic material carries the anticodon?",
-                "mRNA",
-                "tRNA",
-                "rRNA",
-                "snRNA",
-                "B", 3, 2073, "easy"));
+                "Find absolute minimum of f(x)=x^3-6x^2+9x+1 on [0,3].",
+                "f(0)=1", "f(1)=3", "f(2)=1", "f(3)=1",
+                "C", 3, 2073, "hard"));
 
         unit3Questions.add(new Question(
-                "Which type of inheritance involves multiple genes influencing a single trait?",
-                "Polygenic inheritance",
-                "Incomplete dominance",
-                "Codominance",
-                "Single-gene inheritance",
-                "A", 3, 2074, "hard"));
+                "Related rates: A ladder 13 ft slides down wall at 5 ft/s. Find dx/dt when base is 5 ft from wall.",
+                "12/5 ft/s", "5/12 ft/s", "1 ft/s", "13/5 ft/s",
+                "B", 3, 2074, "hard"));
 
         unit3Questions.add(new Question(
-                "Which phase of meiosis separates sister chromatids?",
-                "Anaphase I",
-                "Anaphase II",
-                "Metaphase I",
-                "Telophase I",
-                "B", 3, 2075, "medium"));
+                "Determine concavity of f(x)=x^3-9x^2+24x-5.",
+                "Concave up x>3, concave down x<3", "Concave up x<3", "Concave down x>3", "Concave up all x",
+                "A", 3, 2075, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of mutation adds or removes nucleotides causing a shift in the reading frame?",
-                "Frameshift mutation",
-                "Missense mutation",
-                "Nonsense mutation",
-                "Silent mutation",
-                "A", 3, 2076, "hard"));
+                "Find critical points of f(x)=x^4-4x^3+3x^2.",
+                "x=0, x=1, x=3", "x=1, x=2", "x=0 only", "x=2 only",
+                "A", 3, 2076, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of cross examines two traits simultaneously?",
-                "Monohybrid cross",
-                "Dihybrid cross",
-                "Test cross",
-                "Backcross",
-                "B", 3, 2077, "medium"));
+                "Use first derivative test for f(x)=x^3-3x^2+2 to classify x=0.",
+                "Local max", "Local min", "Neither", "Saddle point",
+                "C", 3, 2077, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process ensures each gamete receives only one allele from each gene?",
-                "Independent assortment",
-                "Segregation",
-                "Crossing over",
-                "Replication",
-                "B", 3, 2078, "easy"));
+                "Optimization: Maximize f(x)=-3x^2+18x-20 on [0,6].",
+                "x=3", "x=0", "x=6", "x=2",
+                "A", 3, 2078, "medium"));
 
         unit3Questions.add(new Question(
-                "Which molecule provides the template for protein synthesis?",
-                "tRNA",
-                "mRNA",
-                "rRNA",
-                "snRNA",
-                "B", 3, 2079, "easy"));
+                "Determine intervals of decrease for f(x)=x^3-12x^2+30x-5.",
+                "x<1 or x>5", "1<x<5", "x>0", "x<0",
+                "B", 3, 2079, "medium"));
+
 
         unit3Questions.add(new Question(
-                "Which process produces gametes with half the chromosome number of the parent cell?",
-                "Mitosis",
-                "Meiosis",
-                "Binary fission",
-                "Fertilization",
-                "B", 3, 2080, "easy"));
+                "Find local maxima of f(x)=x^3-6x^2+9x-1.",
+                "x=1", "x=2", "x=3", "x=0",
+                "A", 3, 2080, "medium"));
 
         unit3Questions.add(new Question(
-                "Which principle states that alleles of different genes assort independently?",
-                "Law of Segregation",
-                "Law of Independent Assortment",
-                "Law of Dominance",
-                "Law of Probability",
-                "B", 3, 2081, "medium"));
+                "Determine intervals of concave down for f(x)=x^3-9x^2+15x.",
+                "x<1", "x>1", "x<0", "x>0",
+                "A", 3, 2081, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of RNA carries the genetic information from DNA to the ribosome?",
-                "mRNA",
-                "tRNA",
-                "rRNA",
-                "snRNA",
-                "A", 3, 2082, "easy"));
+                "Find critical points of f(x)=x^3-12x^2+36x+2.",
+                "x=1, x=3", "x=0, x=2", "x=2, x=4", "x=0, x=3",
+                "B", 3, 2082, "medium"));
 
         unit3Questions.add(new Question(
-                "Which phase of meiosis aligns homologous chromosomes at the metaphase plate?",
-                "Metaphase I",
-                "Metaphase II",
-                "Prophase I",
-                "Prophase II",
+                "Find f''(x) for f(x)=x^4-6x^3+9x^2 to determine concavity.",
+                "12x^2-36x+18", "4x^3-18x^2+18", "12x^2-18x+9", "24x^2-36x+18",
                 "A", 3, 2083, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of mutation changes a single nucleotide but does not change the amino acid?",
-                "Silent mutation",
-                "Missense mutation",
-                "Nonsense mutation",
-                "Frameshift mutation",
-                "A", 3, 2084, "easy"));
+                "Optimization: Maximize f(x)=-2x^2+12x-10 on [0,6].",
+                "x=3", "x=0", "x=6", "x=2",
+                "A", 3, 2084, "medium"));
 
         unit3Questions.add(new Question(
-                "Which enzyme synthesizes the RNA primer needed for DNA polymerase?",
-                "Ligase",
-                "Primase",
-                "Helicase",
-                "DNA polymerase",
+                "Determine intervals of decrease for f(x)=x^3-9x^2+18x-5.",
+                "x<1 or x>3", "1<x<3", "x>0", "x<0",
                 "B", 3, 2085, "medium"));
 
         unit3Questions.add(new Question(
-                "Which cross involves organisms differing in two traits?",
-                "Monohybrid cross",
-                "Dihybrid cross",
-                "Test cross",
-                "Backcross",
+                "Find local minima of f(x)=2x^3-12x^2+18x.",
+                "x=1", "x=2", "x=3", "x=0",
                 "B", 3, 2086, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of inheritance involves multiple genes contributing to one trait?",
-                "Polygenic inheritance",
-                "Incomplete dominance",
-                "Codominance",
-                "Single-gene inheritance",
-                "A", 3, 2087, "hard"));
+                "Find inflection points of f(x)=x^3-3x^2+3x.",
+                "x=1", "x=0", "x=2", "x=-1",
+                "A", 3, 2087, "medium"));
 
         unit3Questions.add(new Question(
-                "Which phase of meiosis separates sister chromatids into different cells?",
-                "Anaphase I",
-                "Anaphase II",
-                "Metaphase I",
-                "Telophase I",
-                "B", 3, 2088, "medium"));
+                "Determine absolute maximum of f(x)=x^3-6x^2+9x+2 on [0,3].",
+                "f(0)=2", "f(1)=4", "f(2)=2", "f(3)=2",
+                "B", 3, 2088, "hard"));
 
         unit3Questions.add(new Question(
-                "Which type of chromosomal mutation reverses a segment within a chromosome?",
-                "Deletion",
-                "Inversion",
-                "Duplication",
-                "Translocation",
-                "B", 3, 2089, "medium"));
+                "Find critical points for f(x)=e^x-x^2.",
+                "x=0, x=1", "x=1 only", "x=-1, x=1", "x=-1 only",
+                "A", 3, 2089, "hard"));
 
         unit3Questions.add(new Question(
-                "Which type of mutation introduces a premature stop codon?",
-                "Missense mutation",
-                "Nonsense mutation",
-                "Frameshift mutation",
-                "Silent mutation",
+                "Determine increasing intervals for f(x)=x^4-8x^3+18x^2-5.",
+                "x<1 or x>3", "1<x<3", "x>0", "x<0",
                 "B", 3, 2090, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of RNA brings amino acids to the ribosome for protein assembly?",
-                "mRNA",
-                "tRNA",
-                "rRNA",
-                "snRNA",
-                "B", 3, 2091, "easy"));
+                "Find f''(x) of f(x)=3x^3-12x^2+15x to analyze concavity.",
+                "18x-24", "6x-12", "18x-12", "12x-12",
+                "A", 3, 2091, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of dominance shows both alleles expressed in the heterozygote?",
-                "Complete dominance",
-                "Codominance",
-                "Incomplete dominance",
-                "Recessive",
-                "B", 3, 2092, "medium"));
+                "Optimization: Minimize f(x)=x^2-10x+20 on [0,10].",
+                "x=5", "x=0", "x=10", "x=4",
+                "A", 3, 2092, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process removes introns from pre-mRNA?",
-                "Transcription",
-                "Translation",
-                "Splicing",
-                "Replication",
-                "C", 3, 2093, "medium"));
+                "Find absolute minimum of f(x)=x^3-9x^2+24x+1 on [0,4].",
+                "f(0)=1", "f(1)=16", "f(2)=8", "f(4)=1",
+                "D", 3, 2093, "hard"));
 
         unit3Questions.add(new Question(
-                "Which enzyme joins Okazaki fragments on the lagging strand during DNA replication?",
-                "Ligase",
-                "Primase",
-                "Helicase",
-                "DNA polymerase",
-                "A", 3, 2094, "medium"));
+                "Related rates: A car moves toward a point at 60 km/h. Distance from observer changes. Find rate of change of distance when 50 km away.",
+                "36 km/h", "50 km/h", "60 km/h", "30 km/h",
+                "A", 3, 2094, "hard"));
 
         unit3Questions.add(new Question(
-                "Which type of cross produces a 9:3:3:1 phenotypic ratio?",
-                "Monohybrid cross",
-                "Dihybrid cross",
-                "Test cross",
-                "Backcross",
-                "B", 3, 2095, "medium"));
+                "Determine concavity of f(x)=x^3-12x^2+36x-10.",
+                "Concave up x>2, concave down x<2", "Concave up x<2", "Concave down x>2", "Concave up all x",
+                "A", 3, 2095, "medium"));
 
         unit3Questions.add(new Question(
-                "Which type of mutation adds or deletes nucleotides altering the reading frame?",
-                "Silent mutation",
-                "Missense mutation",
-                "Frameshift mutation",
-                "Nonsense mutation",
-                "C", 3, 2096, "hard"));
+                "Find critical points of f(x)=x^4-6x^3+8x^2.",
+                "x=0, x=1, x=2", "x=1, x=2", "x=0 only", "x=2 only",
+                "A", 3, 2096, "medium"));
 
         unit3Questions.add(new Question(
-                "Which enzyme unwinds the DNA double helix during replication?",
-                "Helicase",
-                "DNA polymerase",
-                "Ligase",
-                "Primase",
-                "A", 3, 2097, "medium"));
+                "Use first derivative test for f(x)=x^3-4x^2+3x to classify x=0.",
+                "Local max", "Local min", "Neither", "Saddle point",
+                "C", 3, 2097, "medium"));
 
         unit3Questions.add(new Question(
-                "Which phase of meiosis involves pairing of homologous chromosomes?",
-                "Prophase I",
-                "Prophase II",
-                "Metaphase I",
-                "Metaphase II",
+                "Optimization: Maximize f(x)=-x^2+8x-10 on [0,6].",
+                "x=4", "x=0", "x=6", "x=2",
                 "A", 3, 2098, "medium"));
 
         unit3Questions.add(new Question(
-                "Which process ensures each gamete gets only one allele from each gene?",
-                "Segregation",
-                "Independent assortment",
-                "Crossing over",
-                "Replication",
-                "A", 3, 2099, "easy"));
+                "Determine intervals of decrease for f(x)=x^3-9x^2+20x-4.",
+                "x<1 or x>5", "1<x<5", "x>0", "x<0",
+                "B", 3, 2099, "medium"));
 
 
         numUnit3Questions = unit3Questions.size();

@@ -11,10 +11,10 @@ import java.util.Arrays;
 public class Constants {
 
     // Change these prefixes to the said AP prefix. Ex: for AP HAG, change prefix to !hag and slashPrefix to hag.
-    public static String prefix = "!bio";
-    public static String slashPrefix = "bio"; // Yea you have to put a / before this everytime
+    public static String prefix = "!ABcalc";
+    public static String slashPrefix = "abcalc"; // Yea you have to put a / before this everytime
 
-    public static int numUnits = 8; // The number of units the course has. Max of 25 units or else options crash
+    public static int numUnits = 6; // The number of units the course has. Max of 25 units or else options crash
 
     public static int unitQuestionTimeoutInMinutes = 3; // (No Change) - Should be 3
     public static int unitQuestionIntervalCheckInSeconds = 30; // (No Change) - Should be 30
@@ -30,19 +30,19 @@ public class Constants {
 
     public static int[] pointTitles = {0, 100, 250, 500, 1000}; // (No Change) - Points until next title
 
-    public static int[] scorePercents = {77, 61, 42, 23}; // The percents to score a 5, 4, 3, and 2
+    public static int[] scorePercents = {64, 53, 42, 34}; // The percents to score a 5, 4, 3, and 2
 
     // (No Change) - Collegeboard logo
     public static String collegeBoardThumbnail = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN2KG3StxIW0KW9EZP4pbSYbW-_1pJw9YtdR3HsZnyGTu1as-kFCJusA-qDROINnG9vJI&usqp=CAU";
 
     // Picture of the AP course(AP classroom picture)
-    public static String APPicture = "https://img.youtube.com/vi/ZVyoFZRMxbg/maxresdefault.jpg\n";
+    public static String APPicture = "https://images-ext-1.discordapp.net/external/gHeFxwoKPGkstE-bvVuu7Z6vpi06dfjJ5WzSYqVgjdc/https/i.ytimg.com/vi/QUAajZMH1iM/mqdefault.jpg?format=webp&width=240&height=135\n";
 
     // To invite the bot to your server
-    public static String botInviteLink = "https://discord.com/oauth2/authorize?client_id=1407653965176377424&permissions=2147503104&integration_type=0&scope=bot";
+    public static String botInviteLink = "https://discord.com/oauth2/authorize?client_id=1409006943212933133&permissions=2147503104&integration_type=0&scope=bot";
 
     // Bot mention
-    public static String botMention = "<@1407653965176377424>";
+    public static String botMention = "<@1409006943212933133>";
 
     // (No Change) - Integrated AI prompt
     public static String COMMAND_GUIDE_PROMPT =
@@ -72,34 +72,34 @@ public class Constants {
     public static MessageEmbed createResourcesEmbed() {
         EmbedBuilder embed = new EmbedBuilder()
                 .setTitle("📚 AP " + Constants.slashPrefix.toUpperCase() + " Study Resources")
-                .setDescription("Here are some valuable resources to help you succeed in AP Biology:")
-                .setColor(0x27ae60) // green-ish for biology
+                .setDescription("Here are some valuable resources to help you succeed in AP Calculus AB:")
+                .setColor(0x2980b9) // blue-ish for math
                 .setThumbnail(Constants.collegeBoardThumbnail)
 
                 // Official College Board Resources
                 .addField("🎓 Official College Board Resources",
-                        "• [Course Overview](https://apstudents.collegeboard.org/courses/ap-biology)\n" +
-                                "• [Course Description](https://apcentral.collegeboard.org/pdf/ap-biology-course-and-exam-description.pdf)\n" +
-                                "• [Past Exam Questions](https://apcentral.collegeboard.org/courses/ap-biology/exam)\n" +
+                        "• [Course Overview](https://apstudents.collegeboard.org/courses/ap-calculus-ab)\n" +
+                                "• [Course Description](https://apcentral.collegeboard.org/pdf/ap-calculus-ab-course-and-exam-description.pdf)\n" +
+                                "• [Past Exam Questions](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam)\n" +
                                 "• [AP Classroom](https://myap.collegeboard.org/) (Requires teacher login)", false)
 
                 // Video Tutorials
                 .addField("📺 Video Tutorials",
-                        "• [College Board AP Biology Playlist](https://www.youtube.com/playlist?list=PLoGgviqq4845jZR0MgqV8OdX27HPbm0lr)\n" +
-                                "• [Khan Academy AP Biology](https://www.khanacademy.org/science/ap-biology)\n" +
-                                "• [Bozeman Science AP Biology](https://www.youtube.com/playlist?list=PLFCE4D99C4124A27A)", false)
+                        "• [Khan Academy AP Calculus AB](https://www.khanacademy.org/math/ap-calculus-ab)\n" +
+                                "• [PatrickJMT Calculus Tutorials](https://www.youtube.com/user/patrickJMT)\n" +
+                                "• [Professor Leonard Calculus AB Playlist](https://www.youtube.com/playlist?list=PLDesaqWTN6EQ2W9t8jZ0ZZz5TnE0T_TnT)", false)
 
                 // Practice & Study Sites
-                .addField("🧪 Practice & Study Sites",
-                        "• [AP Biology Course Notes](https://www.course-notes.org/Biology)\n" +
-                                "• [Albert.io AP Biology Practice](https://www.albert.io/ap-biology)\n" +
-                                "• [Quizlet AP Biology Flashcards](https://quizlet.com/subject/ap-biology/)", false)
+                .addField("🧮 Practice & Study Sites",
+                        "• [Paul's Online Notes - Calculus AB](http://tutorial.math.lamar.edu/)\n" +
+                                "• [Albert.io AP Calculus AB Practice](https://www.albert.io/ap-calculus-ab)\n" +
+                                "• [Quizlet AP Calculus Flashcards](https://quizlet.com/subject/ap-calculus-ab/)", false)
 
                 // Additional Help
                 .addField("🆘 Additional Help",
-                        "• [CliffsNotes AP Biology Study Guide](https://www.cliffsnotes.com/study-guides/ap/biology)\n" +
-                                "• [Crash Course Biology](https://www.youtube.com/playlist?list=PL3EED4C1D684D3ADF)\n" +
-                                "• [Fiveable AP Biology](https://library.fiveable.me/ap-bio)", false)
+                        "• [MIT OpenCourseWare Single Variable Calculus](https://ocw.mit.edu/courses/mathematics/18-01sc-single-variable-calculus-fall-2010/)\n" +
+                                "• [Fiveable AP Calculus AB](https://library.fiveable.me/ap-calculus-ab)\n" +
+                                "• [PatrickJMT Practice Problems](https://www.youtube.com/user/patrickJMT)", false)
 
                 // Bot Invite
                 .addField("🤖 Bot Invite",
@@ -111,6 +111,7 @@ public class Constants {
     }
 
 
+
     // (No Change) - The total number of questions in the units
     public static int sum;
 
@@ -118,69 +119,58 @@ public class Constants {
     public static void SendAvailableQuestions(MessageReceivedEvent event) {
 
         EmbedBuilder embed = new EmbedBuilder();
-        embed.setTitle("📚 Available AP Biology Practice Questions 📚");
+        embed.setTitle("📚 Available AP Calculus AB Practice Questions 📚");
         embed.setThumbnail(Constants.APPicture);
-        embed.setColor(0x27ae60); // green-ish for biology
+        embed.setColor(0x2980b9); // blue-ish for math
 
         embed.setDescription(String.format(
                 "**Total Questions:** %d\n\nUse `!" + Constants.slashPrefix + "<number>`,  `/" + Constants.slashPrefix + "-practice-question`, or `/" +
                         Constants.slashPrefix + "-test` to start practicing!\n----------------------------------------------------", sum
         ));
 
-        embed.addField("**Unit 1:** Chemistry of Life",
+        embed.addField("**Unit 1:** Limits and Continuity",
                 String.format(
-                        "🔹 **%d questions**\nFocuses on atoms, molecules, macromolecules, water properties, and chemical reactions.\n\u200B",
+                        "🔹 **%d questions**\nCovers limits, one-sided limits, continuity, and the Intermediate Value Theorem.\n\u200B",
                         Unit1.numUnit1Questions),
                 false);
 
-        embed.addField("**Unit 2:** Cell Structure & Function",
+        embed.addField("**Unit 2:** Derivatives: Definition & Fundamental Properties",
                 String.format(
-                        "🔹 **%d questions**\nCovers cell organelles, membrane transport, cell communication, and cell energetics.\n\u200B",
+                        "🔹 **%d questions**\nIncludes derivative definition, rules of differentiation, and derivative interpretations.\n\u200B",
                         Unit2.numUnit2Questions),
                 false);
 
-        embed.addField("**Unit 3:** Genetics & Heredity",
+        embed.addField("**Unit 3:** Derivatives: Applications",
                 String.format(
-                        "🔹 **%d questions**\nIncludes Mendelian genetics, Punnett squares, DNA replication, transcription, and translation.\n\u200B",
+                        "🔹 **%d questions**\nFocuses on curve sketching, optimization, motion problems, and related rates.\n\u200B",
                         Unit3.numUnit3Questions),
                 false);
 
-        embed.addField("**Unit 4:** Cell Communication & Cell Cycle",
+        embed.addField("**Unit 4:** Integration: Basic Techniques & Definite Integrals",
                 String.format(
-                        "🔹 **%d questions**\nFocuses on cell signaling, cell cycle regulation, checkpoints, and cancer biology.\n\u200B",
+                        "🔹 **%d questions**\nCovers antiderivatives, Riemann sums, definite integrals, and the Fundamental Theorem of Calculus.\n\u200B",
                         Unit4.numUnit4Questions),
                 false);
 
-        embed.addField("**Unit 5:** Evolution",
+        embed.addField("**Unit 5:** Applications of Integration",
                 String.format(
-                        "🔹 **%d questions**\nCovers natural selection, speciation, phylogenetics, and population genetics.\n\u200B",
+                        "🔹 **%d questions**\nIncludes area between curves, volume, motion problems, and accumulation of change.\n\u200B",
                         Unit5.numUnit5Questions),
                 false);
 
-        embed.addField("**Unit 6:** Diversity of Life",
+        embed.addField("**Unit 6:** Differential Equations & Slope Fields",
                 String.format(
-                        "🔹 **%d questions**\nIncludes prokaryotes, eukaryotes, protists, plants, fungi, and animal diversity.\n\u200B",
-                        Unit6.numUnit6Questions),
-                false);
-
-        embed.addField("**Unit 7:** Ecology",
-                String.format(
-                        "🔹 **%d questions**\nFocuses on ecosystems, energy flow, biogeochemical cycles, and population dynamics.\n\u200B",
-                        Unit7.numUnit7Questions),
-                false);
-
-        embed.addField("**Unit 8:** Physiology",
-                String.format(
-                        "🔹 **%d questions**\nCovers animal structure and function, homeostasis, plant systems, and feedback mechanisms.\n\n" +
+                        "🔹 **%d questions**\nFocuses on solving separable differential equations, slope fields, and modeling with differential equations.\n\n" +
                                 "[Visit Our Website](https://customdiscordbots.org)\n" +
                                 "Contact <@840216337119969301> for any questions",
-                        Unit8.numUnit8Questions),
+                        Unit6.numUnit6Questions),
                 false);
 
         embed.setFooter("All questions are student-created! Please report if you see any mistakes!");
 
         event.getChannel().sendMessageEmbeds(embed.build()).queue();
     }
+
 
 
 

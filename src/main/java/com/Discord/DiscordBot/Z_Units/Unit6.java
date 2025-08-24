@@ -11,504 +11,504 @@ public class Unit6 {
     public static void initializeUnit6Questions() {
 
         unit6Questions.add(new Question(
-                "Which molecule carries amino acids to the ribosome during translation?",
-                "mRNA", "tRNA", "rRNA", "DNA",
-                "B", 6, 5000, "easy"));
+                "Evaluate ∫0^2 (x^3) dx.",
+                "4", "2", "8", "1",
+                "A", 6, 5000, "easy"));
 
         unit6Questions.add(new Question(
-                "Which process converts DNA information into RNA?",
-                "Translation", "Transcription", "Replication", "Reverse transcription",
-                "B", 6, 5001, "easy"));
+                "Compute ∫ (2x + 5) dx.",
+                "x^2 + 5x + C", "2x^2 + 5x + C", "x^2 + C", "x^2 + 2x + 5 + C",
+                "A", 6, 5001, "easy"));
 
         unit6Questions.add(new Question(
-                "Which type of RNA forms the core of the ribosome and catalyzes peptide bond formation?",
-                "mRNA", "tRNA", "rRNA", "snRNA",
-                "C", 6, 5002, "medium"));
+                "Find ∫ (x^2 e^x) dx using integration by parts.",
+                "x^2 e^x - 2 ∫ x e^x dx + C", "x^2 e^x + C", "x e^x + C", "2x e^x + C",
+                "A", 6, 5002, "hard"));
 
         unit6Questions.add(new Question(
-                "Which region of DNA is recognized and bound by RNA polymerase to initiate transcription?",
-                "Operator", "Promoter", "Enhancer", "Terminator",
-                "B", 6, 5003, "medium"));
+                "Evaluate ∫0^π sin(x) dx.",
+                "2", "1", "0", "-2",
+                "A", 6, 5003, "easy"));
 
         unit6Questions.add(new Question(
-                "Which molecule carries the codon sequence that specifies the order of amino acids?",
-                "mRNA", "tRNA", "rRNA", "DNA",
-                "A", 6, 5004, "easy"));
+                "Compute ∫ cos(3x) dx.",
+                "1/3 sin(3x) + C", "3 sin(3x) + C", "cos(3x) + C", "1/3 cos(3x) + C",
+                "A", 6, 5004, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of operon is typically turned off by a repressor binding to the operator?",
-                "Inducible operon", "Repressible operon", "Constitutive operon", "Positive operon",
-                "B", 6, 5005, "medium"));
+                "Find ∫ (x/(x^2 + 1)) dx.",
+                "1/2 ln|x^2+1| + C", "ln|x| + C", "1/(x^2+1) + C", "x^2/2 + C",
+                "A", 6, 5005, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of RNA contains the anticodon that pairs with the codon on mRNA?",
-                "mRNA", "tRNA", "rRNA", "miRNA",
-                "B", 6, 5006, "medium"));
+                "Evaluate ∫ e^(2x) dx.",
+                "1/2 e^(2x) + C", "2 e^(2x) + C", "e^(2x) + C", "ln(2x) + C",
+                "A", 6, 5006, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of mutation changes a single nucleotide, potentially altering one amino acid?",
-                "Frameshift mutation", "Missense mutation", "Nonsense mutation", "Silent mutation",
-                "B", 6, 5007, "medium"));
+                "Compute ∫0^1 x^2 dx.",
+                "1/3", "1/2", "1/4", "1",
+                "A", 6, 5007, "easy"));
 
         unit6Questions.add(new Question(
-                "Which enzyme unwinds DNA ahead of RNA polymerase during transcription?",
-                "DNA ligase", "Helicase", "RNA polymerase", "Topoisomerase",
-                "B", 6, 5008, "medium"));
+                "Find ∫ (1/√(1-x^2)) dx.",
+                "arcsin(x) + C", "arccos(x) + C", "arctan(x) + C", "-arcsin(x) + C",
+                "A", 6, 5008, "medium"));
 
         unit6Questions.add(new Question(
-                "Which molecule binds to repressors to inhibit their activity in an inducible operon?",
-                "Inducer", "Corepressor", "Activator", "Terminator",
+                "Compute ∫ (x^3 - 2x) dx.",
+                "x^4/4 - x^2 + C", "x^4/4 - 2x^2 + C", "x^3/3 - 2x + C", "x^4 - 2x + C",
                 "A", 6, 5009, "medium"));
 
         unit6Questions.add(new Question(
-                "Which process assembles amino acids into a polypeptide chain according to the mRNA sequence?",
-                "Transcription", "Translation", "Replication", "Splicing",
-                "B", 6, 5010, "easy"));
+                "Evaluate ∫0^1 (3x^2 + 4x + 5) dx.",
+                "11/2", "10/2", "12/2", "9/2",
+                "A", 6, 5010, "easy"));
 
         unit6Questions.add(new Question(
-                "Which region of the operon determines whether RNA polymerase can transcribe the structural genes?",
-                "Promoter", "Operator", "Enhancer", "Terminator",
-                "B", 6, 5011, "medium"));
+                "Compute ∫ x e^x dx using integration by parts.",
+                "x e^x - e^x + C", "x e^x + C", "e^x + C", "x e^x - 2 e^x + C",
+                "A", 6, 5011, "hard"));
 
         unit6Questions.add(new Question(
-                "Which type of operon is usually off but can be turned on in response to a specific substrate?",
-                "Inducible operon", "Repressible operon", "Constitutive operon", "Positive operon",
+                "Find ∫ (x^2 + 1)^2 dx.",
+                "x^5/5 + 2x^3/3 + x + C", "x^4/4 + x^2 + C", "x^5/5 + x^3 + x + C", "x^5/5 + x^3/3 + x + C",
                 "A", 6, 5012, "medium"));
 
         unit6Questions.add(new Question(
-                "Which molecule is a small RNA that can bind to mRNA to inhibit translation in eukaryotes?",
-                "tRNA", "miRNA", "rRNA", "snRNA",
-                "B", 6, 5013, "medium"));
+                "Evaluate ∫0^π/2 sin^2(x) dx.",
+                "π/4", "π/2", "1/2", "1",
+                "A", 6, 5013, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of mutation introduces a premature stop codon into a protein-coding sequence?",
-                "Missense mutation", "Nonsense mutation", "Silent mutation", "Frameshift mutation",
-                "B", 6, 5014, "medium"));
+                "Compute ∫0^1 x^3 dx.",
+                "1/4", "1/3", "1/2", "1",
+                "A", 6, 5014, "easy"));
 
         unit6Questions.add(new Question(
-                "Which eukaryotic process removes introns from pre-mRNA before translation?",
-                "Transcription", "Splicing", "Translation", "Replication",
-                "B", 6, 5015, "medium"));
+                "Find ∫0^π x cos(x) dx using integration by parts.",
+                "0", "π/2", "1", "π",
+                "B", 6, 5015, "hard"));
 
         unit6Questions.add(new Question(
-                "Which type of operon uses a corepressor to activate a repressor and turn the operon off?",
-                "Inducible operon", "Repressible operon", "Constitutive operon", "Positive operon",
-                "B", 6, 5016, "medium"));
+                "Evaluate ∫ (1/(x^2 + 4)) dx.",
+                "1/2 arctan(x/2) + C", "arctan(x/4) + C", "2 arctan(x/2) + C", "1/4 arctan(x/4) + C",
+                "A", 6, 5016, "medium"));
 
         unit6Questions.add(new Question(
-                "Which molecule binds to enhancers to increase transcription of a gene in eukaryotes?",
-                "Repressor", "Transcription factor", "Terminator", "tRNA",
-                "B", 6, 5017, "medium"));
+                "Compute ∫0^1 (2x^3 - x) dx.",
+                "0", "1", "2", "-1",
+                "A", 6, 5017, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of mutation does not change the amino acid sequence of a protein?",
-                "Silent mutation", "Missense mutation", "Nonsense mutation", "Frameshift mutation",
-                "A", 6, 5018, "easy"));
+                "Find ∫ (x^2 ln(x)) dx using integration by parts.",
+                "x^3 ln(x)/3 - x^3/9 + C", "x^3 ln(x)/3 + x^3/9 + C", "x^2 ln(x) - x^2/2 + C", "x^3 ln(x) - x^3/3 + C",
+                "A", 6, 5018, "hard"));
 
         unit6Questions.add(new Question(
-                "Which process in prokaryotes allows multiple genes to be regulated together under a single promoter?",
-                "Operon system", "Splicing", "Enhancer binding", "Alternative RNA processing",
+                "Evaluate ∫0^1 (x^4 + x^3 + x^2 + x + 1) dx.",
+                "31/20", "32/20", "30/20", "33/20",
                 "A", 6, 5019, "medium"));
 
         unit6Questions.add(new Question(
-                "Which eukaryotic mechanism allows a single gene to produce multiple protein isoforms?",
-                "Alternative splicing", "Operon regulation", "Gene silencing", "Frameshift mutation",
-                "A", 6, 5020, "hard"));
+                "Compute ∫ (x^3 + 2x^2 - x + 1) dx.",
+                "x^4/4 + 2x^3/3 - x^2/2 + x + C", "x^4/4 + 2x^2/3 - x^2/2 + x + C", "x^3 + 2x^2 - x + C", "x^4/4 + x^3/3 - x^2/2 + x + C",
+                "A", 6, 5020, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of mutation is most likely to completely disrupt protein function?",
-                "Silent mutation", "Missense mutation", "Nonsense mutation", "Neutral mutation",
-                "C", 6, 5021, "hard"));
+                "Evaluate ∫0^π/2 cos^2(x) dx.",
+                "π/4", "π/2", "1/2", "1",
+                "A", 6, 5021, "medium"));
 
         unit6Questions.add(new Question(
-                "Which regulatory protein binds to the operator region of a lac operon to block transcription when lactose is absent?",
-                "Repressor", "Activator", "Inducer", "Sigma factor",
+                "Compute ∫ e^(3x) dx.",
+                "1/3 e^(3x) + C", "3 e^(3x) + C", "e^(3x) + C", "ln(3x) + C",
                 "A", 6, 5022, "medium"));
 
         unit6Questions.add(new Question(
-                "Which molecule acts as an inducer in the lac operon by binding to the repressor and inactivating it?",
-                "Allolactose", "cAMP", "Tryptophan", "Glucose",
-                "A", 6, 5023, "medium"));
+                "Find ∫ (x^2/(x+1)) dx using long division.",
+                "1/2 x^2 - x + ln|x+1| + C", "x - 1/2 x^2 + ln|x+1| + C", "x^2/(2(x+1)) + C", "x^2/2 + ln|x+1| + C",
+                "A", 6, 5023, "hard"));
 
         unit6Questions.add(new Question(
-                "In eukaryotes, which histone modification is typically associated with increased transcription?",
-                "Methylation", "Acetylation", "Phosphorylation", "Ubiquitination",
-                "B", 6, 5024, "hard"));
+                "Evaluate ∫ (1/(x√(x^2-1))) dx.",
+                "arcsec(x) + C", "arcsin(x) + C", "arctan(x) + C", "ln|x + √(x^2-1)| + C",
+                "D", 6, 5024, "hard"));
 
         unit6Questions.add(new Question(
-                "Which molecule binds to repressible operons to activate the repressor and turn transcription off?",
-                "Inducer", "Corepressor", "Enhancer", "Activator",
-                "B", 6, 5025, "medium"));
+                "Compute ∫0^2 (4x^3 - 2x^2 + x) dx.",
+                "8", "7", "6", "9",
+                "A", 6, 5025, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of RNA molecule can degrade specific mRNA transcripts in eukaryotes to regulate gene expression?",
-                "tRNA", "miRNA", "rRNA", "mRNA",
-                "B", 6, 5026, "hard"));
+                "Find ∫ (cos(x)/sin^2(x)) dx.",
+                "-1/sin(x) + C", "1/sin(x) + C", "-cos(x) + C", "ln|sin(x)| + C",
+                "A", 6, 5026, "hard"));
 
         unit6Questions.add(new Question(
-                "Which experiment would best determine if a transcription factor binds to a specific enhancer sequence?",
-                "Gel electrophoresis", "Chromatin immunoprecipitation (ChIP)", "PCR", "Northern blot",
-                "B", 6, 5027, "hard"));
+                "Evaluate ∫0^1 x^2 e^x dx using integration by parts.",
+                "1/1 e^1 - 2 ∫ x e^x dx", "x^2 e^x + C", "x e^x + C", "2 x e^x + C",
+                "A", 6, 5027, "hard"));
 
         unit6Questions.add(new Question(
-                "Which mutation shifts the reading frame of a gene, altering all downstream amino acids?",
-                "Silent mutation", "Missense mutation", "Nonsense mutation", "Frameshift mutation",
-                "D", 6, 5028, "medium"));
+                "Compute ∫ (x^3 - 3x^2 + 2x) dx.",
+                "x^4/4 - x^3 + x^2 + C", "x^4/4 - 3x^3 + 2x^2 + C", "x^3/3 - 3x^2 + 2x + C", "x^4 - 3x^3 + 2x^2 + C",
+                "A", 6, 5028, "medium"));
 
         unit6Questions.add(new Question(
-                "Which operon is an example of a repressible operon in prokaryotes?",
-                "Lac operon", "Trp operon", "Ara operon", "Gal operon",
-                "B", 6, 5029, "medium"));
+                "Find ∫ (sec^2(x)) dx.",
+                "tan(x) + C", "sec(x) + C", "cos(x) + C", "-tan(x) + C",
+                "A", 6, 5029, "easy"));
 
         unit6Questions.add(new Question(
-                "Which process adds a 5' cap and poly-A tail to pre-mRNA in eukaryotes?",
-                "Translation", "RNA processing", "Transcription", "Replication",
-                "B", 6, 5030, "easy"));
+                "Evaluate ∫ (1/(1+x^2)) dx.",
+                "arctan(x) + C", "arcsin(x) + C", "ln|x| + C", "-arctan(x) + C",
+                "A", 6, 5030, "easy"));
 
         unit6Questions.add(new Question(
-                "Which epigenetic modification typically silences genes by tightening chromatin structure?",
-                "Histone acetylation", "DNA methylation", "Phosphorylation", "Ubiquitination",
-                "B", 6, 5031, "hard"));
+                "Compute ∫ (x^2 - 1)/(x - 1) dx using algebraic simplification.",
+                "x + 1 + C", "x - 1 + C", "x^2 + C", "x^2 - 1 + C",
+                "A", 6, 5031, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of gene regulation allows prokaryotes to conserve energy by only producing enzymes when their substrate is present?",
-                "Repressible operon", "Inducible operon", "Constitutive expression", "Epigenetic modification",
-                "B", 6, 5032, "medium"));
+                "Evaluate ∫0^1 (x^4 + x^3 + x^2 + x + 1) dx.",
+                "31/20", "32/20", "30/20", "33/20",
+                "A", 6, 5032, "medium"));
 
         unit6Questions.add(new Question(
-                "Which mutation in a promoter region is most likely to decrease transcription?",
-                "Point mutation that disrupts the TATA box", "Silent mutation in coding sequence", "Frameshift in an intron", "Missense mutation in a different gene",
-                "A", 6, 5033, "hard"));
+                "Compute ∫0^π sin^3(x) dx.",
+                "2/3", "1/2", "1/3", "3/2",
+                "A", 6, 5033, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of RNA polymerase transcribes mRNA in eukaryotic cells?",
-                "RNA polymerase I", "RNA polymerase II", "RNA polymerase III", "RNA polymerase IV",
-                "B", 6, 5034, "medium"));
+                "Find ∫ (1/(x^2 - 4)) dx using partial fractions.",
+                "1/4 ln|(x-2)/(x+2)| + C", "1/2 ln|(x-2)/(x+2)| + C", "ln|x-2| - ln|x+2| + C", "ln|x+2| - ln|x-2| + C",
+                "A", 6, 5034, "hard"));
 
         unit6Questions.add(new Question(
-                "Which experimental method can measure changes in mRNA levels to study gene expression?",
-                "Southern blot", "Northern blot", "Western blot", "ELISA",
-                "B", 6, 5035, "medium"));
+                "Compute ∫ (x e^(3x)) dx using integration by parts.",
+                "1/3 x e^(3x) - 1/9 e^(3x) + C", "x e^(3x) - e^(3x) + C", "x e^(3x)/3 + C", "e^(3x) + C",
+                "A", 6, 5035, "hard"));
 
         unit6Questions.add(new Question(
-                "Which type of mutation introduces a stop codon prematurely, truncating the protein?",
-                "Missense mutation", "Nonsense mutation", "Silent mutation", "Frameshift mutation",
-                "B", 6, 5036, "medium"));
+                "Evaluate ∫0^1 (3x^2 + 4x + 5) dx.",
+                "11/2", "10/2", "12/2", "9/2",
+                "A", 6, 5036, "easy"));
 
         unit6Questions.add(new Question(
-                "Which regulatory mechanism in eukaryotes involves transcription factors binding to enhancers located far from the gene?",
-                "Operon regulation", "Long-range enhancer activation", "RNA interference", "Post-translational modification",
-                "B", 6, 5037, "hard"));
+                "Compute ∫ (x^2 cos(x)) dx using integration by parts.",
+                "x^2 sin(x) - 2 ∫ x sin(x) dx + C", "x^2 sin(x) + C", "x sin(x) - ∫ sin(x) dx + C", "x^2 cos(x) + C",
+                "A", 6, 5037, "hard"));
 
         unit6Questions.add(new Question(
-                "Which molecular mechanism allows prokaryotes to coordinate expression of multiple genes in a single mRNA transcript?",
-                "Alternative splicing", "Operon system", "RNA editing", "miRNA regulation",
-                "B", 6, 5038, "medium"));
+                "Find ∫0^1 (x^2 + 2x + 1) dx.",
+                "7/3", "2", "5/3", "3",
+                "A", 6, 5038, "easy"));
 
         unit6Questions.add(new Question(
-                "Which experimental approach could determine if a mutation affects transcription initiation rather than mRNA stability?",
-                "Reporter gene assay", "Western blot", "Chromatin immunoprecipitation (ChIP)", "Gel electrophoresis",
-                "A", 6, 5039, "hard"));
+                "Evaluate ∫0^π/2 x sin(x) dx using integration by parts.",
+                "1", "0", "π/2", "π",
+                "C", 6, 5039, "hard"));
 
         unit6Questions.add(new Question(
-                "Which molecule recruits RNA polymerase to a eukaryotic promoter?",
-                "Enhancer", "Sigma factor", "Transcription factor", "tRNA",
-                "C", 6, 5040, "medium"));
+                "Compute ∫ (4x^3 - x^2 + 2x - 1) dx.",
+                "x^4 - x^3/3 + x^2 - x + C", "x^4 - x^3/3 + x^2 + x + C", "x^4/4 - x^3/3 + x^2 - x + C", "x^4/4 - x^2 + x - 1 + C",
+                "A", 6, 5040, "medium"));
 
         unit6Questions.add(new Question(
-                "Which mechanism allows cells to regulate gene expression after transcription has occurred?",
-                "Alternative splicing", "Operon control", "Epigenetic modification", "Post-transcriptional regulation",
-                "D", 6, 5041, "hard"));
+                "Evaluate ∫0^1 (x^5 - 3x^3 + x) dx.",
+                "0", "1/6", "-1/6", "1/3",
+                "A", 6, 5041, "medium"));
 
         unit6Questions.add(new Question(
-                "Which mutation changes a codon but does not alter the encoded amino acid?",
-                "Silent mutation", "Missense mutation", "Nonsense mutation", "Frameshift mutation",
-                "A", 6, 5042, "medium"));
+                "Compute ∫ e^(2x) sin(3x) dx using integration by parts.",
+                "e^(2x)(2 sin(3x) - 3 cos(3x))/13 + C", "-e^(2x)(2 sin(3x) - 3 cos(3x))/13 + C", "e^(2x) sin(3x) + C", "2 e^(2x) sin(3x) + C",
+                "A", 6, 5042, "hard"));
 
         unit6Questions.add(new Question(
-                "Which small RNA molecule in eukaryotes can block translation by binding to mRNA?",
-                "tRNA", "miRNA", "rRNA", "snRNA",
-                "B", 6, 5043, "medium"));
+                "Find ∫ (x^3 - 2x + 1) dx.",
+                "x^4/4 - x^2 + x + C", "x^4/4 - x^2 + 1 + C", "x^3/3 - 2x + C", "x^4/4 - 2x^2 + x + C",
+                "A", 6, 5043, "medium"));
 
         unit6Questions.add(new Question(
-                "Which operon is turned off by a corepressor binding to the repressor protein?",
-                "Lac operon", "Trp operon", "Ara operon", "Gal operon",
+                "Evaluate ∫0^π sin^2(x) dx using the power-reduction formula.",
+                "π/2", "π/4", "1", "1/2",
                 "B", 6, 5044, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of epigenetic modification is commonly associated with silencing a gene?",
-                "Histone acetylation", "DNA methylation", "Histone phosphorylation", "Ubiquitination",
-                "B", 6, 5045, "hard"));
+                "Compute ∫ (1/(x^2 + 9)) dx.",
+                "1/3 arctan(x/3) + C", "arctan(x/9) + C", "3 arctan(x/3) + C", "1/9 arctan(x/9) + C",
+                "A", 6, 5045, "medium"));
 
         unit6Questions.add(new Question(
-                "Which enzyme synthesizes RNA from a DNA template during transcription?",
-                "DNA polymerase", "RNA polymerase", "Ligase", "Primase",
-                "B", 6, 5046, "easy"));
+                "Find ∫0^1 (x^4 + 2x^3 - x + 1) dx.",
+                "11/5", "12/5", "9/5", "10/5",
+                "A", 6, 5046, "medium"));
 
         unit6Questions.add(new Question(
-                "Which experimental method allows visualization of mRNA levels for a specific gene?",
-                "Southern blot", "Northern blot", "Western blot", "ELISA",
-                "B", 6, 5047, "medium"));
+                "Compute ∫ (x^2 cos(2x)) dx using integration by parts.",
+                "x^2 sin(2x)/2 - ∫ x sin(2x) dx + C", "x^2 sin(2x) + C", "x sin(2x) - ∫ sin(2x) dx + C", "x^2 cos(2x) + C",
+                "A", 6, 5047, "hard"));
 
         unit6Questions.add(new Question(
-                "Which mutation type introduces a premature stop codon, truncating the protein?",
-                "Missense mutation", "Nonsense mutation", "Silent mutation", "Frameshift mutation",
-                "B", 6, 5048, "medium"));
+                "Evaluate ∫ (3x^2 + 4x + 5) dx.",
+                "x^3 + 2x^2 + 5x + C", "x^3 + 2x^2 + 5 + C", "x^3/3 + 2x^2 + 5x + C", "x^3 + 4x^2 + 5x + C",
+                "A", 6, 5048, "medium"));
 
         unit6Questions.add(new Question(
-                "Which sequence in DNA is recognized by repressors to block transcription?",
-                "Promoter", "Operator", "Enhancer", "Terminator",
-                "B", 6, 5049, "medium"));
+                "Compute ∫0^1 (2x^3 - x^2 + x - 1) dx.",
+                "-1/2", "1/2", "0", "1",
+                "A", 6, 5049, "medium"));
 
         unit6Questions.add(new Question(
-                "Which process allows a single gene to produce multiple protein variants in eukaryotes?",
-                "Alternative splicing", "RNA editing", "Transcription initiation", "Operon regulation",
-                "A", 6, 5050, "hard"));
+                "Find ∫ (x^3 + x^2 + x + 1) dx.",
+                "x^4/4 + x^3/3 + x^2/2 + x + C", "x^3/3 + x^2/2 + x + 1 + C", "x^4/4 + x^3/3 + x + 1 + C", "x^4/4 + x^3/3 + x^2/2 + 1 + C",
+                "A", 6, 5050, "medium"));
 
         unit6Questions.add(new Question(
-                "Which regulatory molecule binds to an activator to enhance transcription in an inducible operon?",
-                "Corepressor", "Inducer", "Repressor", "miRNA",
-                "B", 6, 5051, "medium"));
+                "Evaluate ∫0^π/4 tan(x) dx.",
+                "-ln|cos(x)| from 0 to π/4", "ln|sin(x)| from 0 to π/4", "tan(x) from 0 to π/4", "sec(x) from 0 to π/4",
+                "A", 6, 5051, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of mutation is most likely to affect the structure and function of a protein significantly?",
-                "Silent mutation", "Missense mutation", "Frameshift mutation", "Synonymous mutation",
-                "C", 6, 5052, "hard"));
+                "Compute ∫ (x^2 - 1)^2 dx.",
+                "x^5/5 - 2x^3/3 + x + C", "x^4 - x^2 + C", "x^5/5 - 2x^2 + x + C", "x^4/4 - 2x^3/3 + x + C",
+                "A", 6, 5052, "medium"));
 
         unit6Questions.add(new Question(
-                "Which experimental approach uses a reporter gene to study promoter activity?",
-                "Northern blot", "Western blot", "Reporter assay", "ChIP",
-                "C", 6, 5053, "hard"));
+                "Find ∫0^1 (x^5 - 2x^3 + x) dx.",
+                "0", "1/6", "-1/6", "1/3",
+                "A", 6, 5053, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of RNA modification adds a poly-A tail to stabilize the transcript?",
-                "5' capping", "3' polyadenylation", "Splicing", "RNA editing",
-                "B", 6, 5054, "medium"));
+                "Compute ∫ (1/(x^2 - 1)) dx using partial fractions.",
+                "1/2 ln|(x-1)/(x+1)| + C", "ln|x-1| - ln|x+1| + C", "ln|x+1| - ln|x-1| + C", "1/(x-1) - 1/(x+1) + C",
+                "A", 6, 5054, "hard"));
 
         unit6Questions.add(new Question(
-                "Which operon allows prokaryotes to conserve resources by only expressing genes when needed?",
-                "Constitutive operon", "Inducible operon", "Repressible operon", "Alternative operon",
-                "B", 6, 5055, "medium"));
+                "Evaluate ∫0^1 (4x^3 + 3x^2 + 2x + 1) dx.",
+                "11/4", "10/4", "12/4", "9/4",
+                "A", 6, 5055, "medium"));
 
         unit6Questions.add(new Question(
-                "Which molecule binds to enhancers in eukaryotes to increase transcription?",
-                "Repressor", "Transcription factor", "RNA polymerase", "tRNA",
-                "B", 6, 5056, "medium"));
+                "Compute ∫ (x^3 e^x) dx using integration by parts.",
+                "x^3 e^x - 3 ∫ x^2 e^x dx + C", "x^3 e^x + C", "x^2 e^x + C", "3x^3 e^x + C",
+                "A", 6, 5056, "hard"));
 
         unit6Questions.add(new Question(
-                "Which mutation type can disrupt all downstream codons if it involves insertion or deletion of nucleotides?",
-                "Silent mutation", "Missense mutation", "Frameshift mutation", "Nonsense mutation",
-                "C", 6, 5057, "medium"));
+                "Find ∫0^1 (x^4 + x^2 + 1) dx.",
+                "7/5", "6/5", "8/5", "5/4",
+                "A", 6, 5057, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of RNA guides ribosomes to the correct start codon in prokaryotic translation?",
-                "tRNA", "rRNA", "mRNA", "snRNA",
-                "C", 6, 5058, "medium"));
+                "Evaluate ∫ (2x^2 - 3x + 1) dx.",
+                "2x^3/3 - 3x^2/2 + x + C", "x^3 - 3x^2/2 + x + C", "2x^2 - 3x + 1 + C", "x^3/3 - 3x^2/2 + x + C",
+                "A", 6, 5058, "medium"));
 
         unit6Questions.add(new Question(
-                "Which experimental technique can determine if a transcription factor binds a specific DNA sequence in vivo?",
-                "ChIP (Chromatin immunoprecipitation)", "Northern blot", "Western blot", "Gel electrophoresis",
-                "A", 6, 5059, "hard"));
+                "Compute ∫0^π/2 x cos(x) dx using integration by parts.",
+                "0", "π/2", "1", "π",
+                "B", 6, 5059, "hard"));
 
         unit6Questions.add(new Question(
-                "Which type of regulatory sequence in DNA increases transcription by binding transcription factors even if located far from the promoter?",
-                "Operator", "Enhancer", "Silencer", "Terminator",
-                "B", 6, 5060, "hard"));
+                "Compute ∫ (x^3 + 2x^2 + x + 1) dx.",
+                "x^4/4 + 2x^3/3 + x^2/2 + x + C", "x^4/4 + 2x^2/3 + x^2/2 + x + C", "x^3 + 2x^2 + x + C", "x^4/4 + x^3/3 - x^2/2 + x + C",
+                "A", 6, 5060, "medium"));
 
         unit6Questions.add(new Question(
-                "Which molecule binds to repressors in an inducible operon to deactivate the repressor and allow transcription?",
-                "Corepressor", "Inducer", "Activator", "Sigma factor",
-                "B", 6, 5061, "medium"));
+                "Evaluate ∫0^1 (x^5 - 2x^3 + x) dx.",
+                "0", "1/6", "-1/6", "1/3",
+                "A", 6, 5061, "medium"));
 
         unit6Questions.add(new Question(
-                "Which RNA molecule contains the anticodon that pairs with the codon on mRNA?",
-                "mRNA", "tRNA", "rRNA", "snRNA",
-                "B", 6, 5062, "easy"));
+                "Compute ∫ (x e^(2x)) dx using integration by parts.",
+                "1/2 x e^(2x) - 1/4 e^(2x) + C", "x e^(2x) - e^(2x) + C", "x e^(2x)/2 + C", "e^(2x) + C",
+                "A", 6, 5062, "hard"));
 
         unit6Questions.add(new Question(
-                "Which experimental technique can be used to quantify the expression levels of multiple genes simultaneously?",
-                "Northern blot", "Microarray analysis", "Western blot", "PCR",
-                "B", 6, 5063, "hard"));
+                "Find ∫ (x^4 - 2x^2 + 1) dx.",
+                "x^5/5 - 2x^3/3 + x + C", "x^4/4 - 2x^2 + 1 + C", "x^3/3 - 2x^2 + x + C", "x^5/5 - x^2 + x + C",
+                "A", 6, 5063, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of mutation can change the amino acid sequence but not introduce a stop codon?",
-                "Silent mutation", "Missense mutation", "Nonsense mutation", "Frameshift mutation",
-                "B", 6, 5064, "medium"));
+                "Evaluate ∫0^π/2 sin(x) cos(x) dx using substitution.",
+                "1/2", "1", "0", "π/4",
+                "A", 6, 5064, "medium"));
 
         unit6Questions.add(new Question(
-                "Which process removes introns from pre-mRNA in eukaryotic cells?",
-                "Translation", "Splicing", "Transcription", "Replication",
-                "B", 6, 5065, "medium"));
+                "Compute ∫ (1/(x^2 + 1)^2) dx.",
+                "1/2 (arctan(x) + x/(x^2 + 1)) + C", "arctan(x) + C", "x/(x^2 + 1) + C", "-1/(x^2 + 1) + C",
+                "A", 6, 5065, "hard"));
 
         unit6Questions.add(new Question(
-                "Which mechanism allows prokaryotes to regulate multiple genes under a single promoter simultaneously?",
-                "Operon system", "Alternative splicing", "miRNA regulation", "Epigenetic modification",
+                "Find ∫0^1 (2x^3 - x^2 + 3x - 1) dx.",
+                "1/2", "1", "0", "3/2",
                 "A", 6, 5066, "medium"));
 
         unit6Questions.add(new Question(
-                "Which molecule serves as the effector that activates the repressor in a repressible operon?",
-                "Inducer", "Corepressor", "Activator", "RNA polymerase",
-                "B", 6, 5067, "medium"));
+                "Compute ∫ (x^2 ln(x)) dx using integration by parts.",
+                "x^3 ln(x)/3 - x^3/9 + C", "x^3 ln(x)/3 + x^3/9 + C", "x^2 ln(x) - x^2/2 + C", "x^3 ln(x) - x^3/3 + C",
+                "A", 6, 5067, "hard"));
 
         unit6Questions.add(new Question(
-                "Which type of mutation is most likely to completely disrupt protein function by altering all downstream codons?",
-                "Silent mutation", "Missense mutation", "Nonsense mutation", "Frameshift mutation",
-                "D", 6, 5068, "hard"));
+                "Evaluate ∫0^1 (x^4 + 2x^3 + x^2 + 1) dx.",
+                "27/20", "26/20", "25/20", "28/20",
+                "A", 6, 5068, "medium"));
 
         unit6Questions.add(new Question(
-                "Which RNA polymerase is responsible for synthesizing rRNA in eukaryotic cells?",
-                "RNA polymerase I", "RNA polymerase II", "RNA polymerase III", "RNA polymerase IV",
-                "A", 6, 5069, "medium"));
+                "Compute ∫ (x^2 cos(x)) dx using integration by parts.",
+                "x^2 sin(x) - 2 ∫ x sin(x) dx + C", "x^2 sin(x) + C", "x sin(x) - ∫ sin(x) dx + C", "x^2 cos(x) + C",
+                "A", 6, 5069, "hard"));
 
         unit6Questions.add(new Question(
-                "Which type of experimental approach measures whether a protein binds to a specific DNA sequence in vitro?",
-                "Electrophoretic mobility shift assay (EMSA)", "Northern blot", "Western blot", "Reporter assay",
-                "A", 6, 5070, "hard"));
+                "Find ∫ (x^3 + x^2 - x + 1) dx.",
+                "x^4/4 + x^3/3 - x^2/2 + x + C", "x^4/4 + x^3/3 - x^2 + x + C", "x^3 + x^2 - x + C", "x^4/4 + x^3/3 + x^2/2 + x + C",
+                "A", 6, 5070, "medium"));
 
         unit6Questions.add(new Question(
-                "Which epigenetic modification typically relaxes chromatin and increases gene transcription?",
-                "DNA methylation", "Histone acetylation", "Histone methylation", "Ubiquitination",
-                "B", 6, 5071, "hard"));
+                "Evaluate ∫0^π/4 tan^2(x) dx.",
+                "1 - π/4", "π/4", "1", "0",
+                "A", 6, 5071, "medium"));
 
         unit6Questions.add(new Question(
-                "Which molecule binds to the operator to prevent transcription in the absence of a substrate in an inducible operon?",
-                "Repressor", "Activator", "Inducer", "Corepressor",
-                "A", 6, 5072, "medium"));
+                "Compute ∫ (1/(x^2 - 9)) dx using partial fractions.",
+                "1/6 ln|(x-3)/(x+3)| + C", "1/3 ln|(x-3)/(x+3)| + C", "ln|x-3| - ln|x+3| + C", "1/(x-3) - 1/(x+3) + C",
+                "A", 6, 5072, "hard"));
 
         unit6Questions.add(new Question(
-                "Which type of RNA serves as the template for protein synthesis?",
-                "tRNA", "mRNA", "rRNA", "snRNA",
-                "B", 6, 5073, "easy"));
+                "Find ∫0^1 (x^3 - x^2 + x - 1) dx.",
+                "-1/4", "1/4", "0", "1/2",
+                "A", 6, 5073, "medium"));
 
         unit6Questions.add(new Question(
-                "Which experimental method can identify all mRNA transcripts present in a eukaryotic cell?",
-                "Western blot", "RNA sequencing (RNA-seq)", "Northern blot", "Microarray analysis",
-                "B", 6, 5074, "hard"));
+                "Compute ∫ (x^2 e^(2x)) dx using integration by parts.",
+                "x^2 e^(2x)/2 - ∫ x e^(2x) dx + C", "x^2 e^(2x) + C", "x e^(2x) + C", "2 x^2 e^(2x) + C",
+                "A", 6, 5074, "hard"));
 
         unit6Questions.add(new Question(
-                "Which type of operon is normally on but can be turned off by the binding of a corepressor-repressor complex?",
-                "Inducible operon", "Repressible operon", "Constitutive operon", "Enhancer-regulated operon",
-                "B", 6, 5075, "medium"));
+                "Evaluate ∫0^π (1 - cos(x)) dx.",
+                "π", "0", "1", "2π",
+                "A", 6, 5075, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of mutation introduces a stop codon and truncates a protein prematurely?",
-                "Missense mutation", "Nonsense mutation", "Silent mutation", "Frameshift mutation",
-                "B", 6, 5076, "medium"));
+                "Compute ∫ (x^3 - 2x^2 + x) dx.",
+                "x^4/4 - 2x^3/3 + x^2/2 + C", "x^4/4 - 2x^2 + x + C", "x^3/3 - 2x^2 + x + C", "x^4 - 2x^3 + x^2 + C",
+                "A", 6, 5076, "medium"));
 
         unit6Questions.add(new Question(
-                "Which regulatory element in eukaryotes can decrease transcription when bound by specific proteins?",
-                "Enhancer", "Silencer", "Promoter", "Operator",
-                "B", 6, 5077, "hard"));
+                "Find ∫ (cos(x)/(1 + sin(x))) dx.",
+                "ln|1 + sin(x)| + C", "-ln|1 + sin(x)| + C", "ln|cos(x)| + C", "-ln|cos(x)| + C",
+                "A", 6, 5077, "hard"));
 
         unit6Questions.add(new Question(
-                "Which molecular mechanism regulates eukaryotic gene expression by degrading specific mRNA molecules?",
-                "miRNA-mediated silencing", "DNA methylation", "Histone acetylation", "Frameshift mutation",
-                "A", 6, 5078, "hard"));
+                "Compute ∫0^1 (2x^2 - 3x + 1) dx.",
+                "0", "1", "-1", "1/2",
+                "A", 6, 5078, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of mutation in a promoter region is most likely to decrease transcription efficiency?",
-                "Point mutation disrupting TATA box", "Silent mutation in coding region", "Frameshift mutation in intron", "Missense mutation in distant gene",
-                "A", 6, 5079, "hard"));
+                "Evaluate ∫ (x^4 + x^2 + 1) dx.",
+                "x^5/5 + x^3/3 + x + C", "x^5/5 + x^3 + x + C", "x^4/4 + x^2 + 1 + C", "x^5/5 + x^3/2 + x + C",
+                "A", 6, 5079, "medium"));
+        unit6Questions.add(new Question(
+                "Compute ∫ (x^3 + 2x^2 + x + 1) dx.",
+                "x^4/4 + 2x^3/3 + x^2/2 + x + C", "x^4/4 + 2x^2/3 + x^2/2 + x + C", "x^3 + 2x^2 + x + C", "x^4/4 + x^3/3 - x^2/2 + x + C",
+                "A", 6, 5080, "medium"));
 
         unit6Questions.add(new Question(
-                "Which process allows prokaryotic genes in an operon to be co-transcribed into a single mRNA molecule?",
-                "Alternative splicing", "Operon system", "RNA editing", "miRNA regulation",
-                "B", 6, 5080, "medium"));
-
-        unit6Questions.add(new Question(
-                "Which small molecule binds to the lac repressor to induce transcription of lactose-metabolizing genes?",
-                "Allolactose", "cAMP", "Tryptophan", "Glucose",
+                "Evaluate ∫0^1 (x^5 - 3x^3 + 2x) dx.",
+                "0", "1/6", "-1/6", "1/3",
                 "A", 6, 5081, "medium"));
 
         unit6Questions.add(new Question(
-                "Which regulatory mechanism in eukaryotes allows genes to be silenced without changing the DNA sequence?",
-                "DNA methylation", "Frameshift mutation", "Missense mutation", "Inducer binding",
+                "Compute ∫ (e^(2x) cos(3x)) dx using integration by parts.",
+                "(2 e^(2x) sin(3x) + 3 e^(2x) cos(3x))/13 + C", "-(2 e^(2x) sin(3x) + 3 e^(2x) cos(3x))/13 + C", "e^(2x) cos(3x) + C", "2 e^(2x) cos(3x) + C",
                 "A", 6, 5082, "hard"));
 
         unit6Questions.add(new Question(
-                "Which technique can be used to detect the binding of transcription factors to DNA sequences in living cells?",
-                "ChIP (Chromatin immunoprecipitation)", "Northern blot", "Western blot", "Reporter assay",
-                "A", 6, 5083, "hard"));
+                "Find ∫ (x^4 - x^2 + 1) dx.",
+                "x^5/5 - x^3/3 + x + C", "x^4 - x^2 + 1 + C", "x^3/3 - x^2 + x + C", "x^5/5 - x^2 + x + C",
+                "A", 6, 5083, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of RNA molecule delivers specific amino acids to the ribosome during translation?",
-                "mRNA", "tRNA", "rRNA", "snRNA",
-                "B", 6, 5084, "easy"));
+                "Evaluate ∫0^π/2 sin^3(x) dx.",
+                "2/3", "1/2", "1/3", "3/2",
+                "A", 6, 5084, "medium"));
 
         unit6Questions.add(new Question(
-                "Which experimental approach could determine if a mutation affects transcription initiation rather than mRNA stability?",
-                "Reporter gene assay", "Western blot", "Gel electrophoresis", "ChIP",
-                "A", 6, 5085, "hard"));
+                "Compute ∫ (1/(x^2 + 16)) dx.",
+                "1/4 arctan(x/4) + C", "arctan(x/16) + C", "4 arctan(x/4) + C", "1/16 arctan(x/16) + C",
+                "A", 6, 5085, "medium"));
 
         unit6Questions.add(new Question(
-                "Which operon is an example of an inducible system in prokaryotes?",
-                "Lac operon", "Trp operon", "Constitutive operon", "Ara operon",
+                "Find ∫0^1 (x^3 + x^2 - x + 1) dx.",
+                "7/12", "2/3", "3/4", "5/6",
                 "A", 6, 5086, "medium"));
 
         unit6Questions.add(new Question(
-                "Which mutation adds or deletes nucleotides and shifts the reading frame of a gene?",
-                "Silent mutation", "Missense mutation", "Nonsense mutation", "Frameshift mutation",
-                "D", 6, 5087, "medium"));
+                "Compute ∫ (x^2 sin(2x)) dx using integration by parts.",
+                "-x^2 cos(2x)/2 + ∫ x cos(2x) dx + C", "x^2 sin(2x) + C", "x sin(2x) - ∫ sin(2x) dx + C", "-x^2 sin(2x) + C",
+                "A", 6, 5087, "hard"));
 
         unit6Questions.add(new Question(
-                "Which epigenetic modification usually activates gene transcription by loosening chromatin structure?",
-                "DNA methylation", "Histone acetylation", "Histone methylation", "Ubiquitination",
-                "B", 6, 5088, "hard"));
+                "Evaluate ∫ (4x^3 - 3x^2 + 2x - 1) dx.",
+                "x^4 - x^3 + x^2 - x + C", "x^4 - x^3 + x^2 + x + C", "x^4/4 - x^3 + x^2 - x + C", "x^4/4 - x^2 + x - 1 + C",
+                "A", 6, 5088, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of RNA in eukaryotes guides the RNA-induced silencing complex (RISC) to target mRNAs?",
-                "tRNA", "miRNA", "rRNA", "snRNA",
-                "B", 6, 5089, "hard"));
+                "Compute ∫0^1 (x^5 - 2x^3 + x) dx.",
+                "0", "1/6", "-1/6", "1/3",
+                "A", 6, 5089, "medium"));
 
         unit6Questions.add(new Question(
-                "Which region of a prokaryotic operon controls access of RNA polymerase to the structural genes?",
-                "Promoter", "Operator", "Enhancer", "Terminator",
-                "B", 6, 5090, "medium"));
+                "Find ∫ (1/(x^2 - 16)) dx using partial fractions.",
+                "1/8 ln|(x-4)/(x+4)| + C", "1/4 ln|(x-4)/(x+4)| + C", "ln|x-4| - ln|x+4| + C", "1/(x-4) - 1/(x+4) + C",
+                "A", 6, 5090, "hard"));
 
         unit6Questions.add(new Question(
-                "Which mutation in a promoter region is most likely to reduce transcription efficiency?",
-                "Point mutation in TATA box", "Frameshift mutation in coding region", "Missense mutation in intron", "Silent mutation downstream",
-                "A", 6, 5091, "hard"));
+                "Evaluate ∫0^1 (2x^3 - x^2 + x - 1) dx.",
+                "-1/4", "1/4", "0", "1/2",
+                "A", 6, 5091, "medium"));
 
         unit6Questions.add(new Question(
-                "Which molecular mechanism allows eukaryotes to produce multiple proteins from a single gene?",
-                "Alternative splicing", "Operon regulation", "Frameshift mutation", "RNA editing",
+                "Compute ∫ (x^2 e^(3x)) dx using integration by parts.",
+                "x^2 e^(3x)/3 - 2 ∫ x e^(3x)/3 dx + C", "x^2 e^(3x) + C", "x e^(3x) + C", "3 x^2 e^(3x) + C",
                 "A", 6, 5092, "hard"));
 
         unit6Questions.add(new Question(
-                "Which molecule acts as a corepressor in the trp operon to turn transcription off when tryptophan is abundant?",
-                "Allolactose", "Tryptophan", "cAMP", "Glucose",
-                "B", 6, 5093, "medium"));
+                "Find ∫0^1 (x^4 + x^2 + 1) dx.",
+                "7/5", "6/5", "8/5", "5/4",
+                "A", 6, 5093, "medium"));
 
         unit6Questions.add(new Question(
-                "Which experimental method can measure the relative abundance of specific mRNA molecules in a sample?",
-                "Northern blot", "Western blot", "Southern blot", "ELISA",
+                "Evaluate ∫ (3x^2 - 2x + 1) dx.",
+                "x^3 - x^2 + x + C", "x^3 - 2x^2 + x + C", "3x^3 - 2x^2 + x + C", "x^3 - x^2 + 1 + C",
                 "A", 6, 5094, "medium"));
 
         unit6Questions.add(new Question(
-                "Which regulatory element in eukaryotes can suppress transcription when bound by specific proteins?",
-                "Enhancer", "Silencer", "Promoter", "Operator",
-                "B", 6, 5095, "hard"));
+                "Compute ∫0^π/2 x sin(x) dx using integration by parts.",
+                "1", "0", "π/2", "1/2",
+                "D", 6, 5095, "hard"));
 
         unit6Questions.add(new Question(
-                "Which type of RNA is synthesized complementary to a DNA template during transcription?",
-                "tRNA", "mRNA", "rRNA", "snRNA",
-                "B", 6, 5096, "easy"));
+                "Find ∫ (x^3 + 3x^2 + x + 1) dx.",
+                "x^4/4 + x^3 + x^2/2 + x + C", "x^4/4 + 3x^3 + x^2/2 + x + C", "x^3 + 3x^2 + x + C", "x^4/4 + 3x^2 + x + C",
+                "A", 6, 5096, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of mutation changes one amino acid to another, potentially altering protein function?",
-                "Silent mutation", "Missense mutation", "Nonsense mutation", "Frameshift mutation",
-                "B", 6, 5097, "medium"));
+                "Evaluate ∫0^1 (x^4 - x^3 + x^2 - x + 1) dx.",
+                "13/20", "12/20", "11/20", "14/20",
+                "A", 6, 5097, "medium"));
 
         unit6Questions.add(new Question(
-                "Which type of gene regulation occurs when a transcription factor increases the rate of transcription by binding an enhancer?",
-                "Repression", "Activation", "Silencing", "Termination",
-                "B", 6, 5098, "medium"));
+                "Compute ∫ (x cos(3x)) dx using integration by parts.",
+                "x sin(3x)/3 + ∫ sin(3x)/3 dx + C", "x sin(3x)/3 - ∫ sin(3x)/3 dx + C", "x cos(3x) + C", "sin(3x)/3 + C",
+                "B", 6, 5098, "hard"));
 
         unit6Questions.add(new Question(
-                "Which experiment could determine whether a specific miRNA is responsible for silencing a particular mRNA?",
-                "miRNA knockdown and mRNA quantification", "Western blot", "Southern blot", "Reporter assay",
-                "A", 6, 5099, "hard"));
+                "Find ∫0^1 (2x^2 - 3x + 1) dx.",
+                "0", "1", "-1", "1/2",
+                "A", 6, 5099, "medium"));
+
 
 
         numUnit6Questions = unit6Questions.size();

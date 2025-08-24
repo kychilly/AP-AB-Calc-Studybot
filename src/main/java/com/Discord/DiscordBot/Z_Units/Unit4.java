@@ -11,504 +11,504 @@ public class Unit4 {
     public static void initializeUnit4Questions() {
 
         unit4Questions.add(new Question(
-                "Which type of cell signaling involves a cell releasing a signal that affects nearby cells?",
-                "Paracrine signaling", "Endocrine signaling", "Autocrine signaling", "Synaptic signaling",
-                "A", 4, 3000, "medium"));
+                "Evaluate ∫0^2 (3x^2) dx.",
+                "8", "4", "6", "12",
+                "A", 4, 3000, "easy"));
 
         unit4Questions.add(new Question(
-                "Which phase of the cell cycle is characterized by DNA replication?",
-                "G1 phase", "S phase", "G2 phase", "M phase",
-                "B", 4, 3001, "easy"));
+                "Compute ∫1^3 (2x+1) dx.",
+                "9", "8", "10", "7",
+                "C", 4, 3001, "easy"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint ensures that chromosomes are properly aligned before anaphase?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
-                "C", 4, 3002, "medium"));
+                "Find ∫(x^3-2x) dx.",
+                "x^4/4 - x^2 + C", "x^4/4 - x + C", "x^3/3 - x^2 + C", "x^4 - x^2 + C",
+                "A", 4, 3002, "medium"));
 
         unit4Questions.add(new Question(
-                "Which type of signal transduction molecule relays signals from a receptor to target molecules inside the cell?",
-                "Ligand", "Second messenger", "Receptor kinase", "Ion channel",
-                "B", 4, 3003, "medium"));
+                "Evaluate ∫ e^x dx.",
+                "e^x + C", "ln(x) + C", "1/e^x + C", "x*e^x + C",
+                "A", 4, 3003, "easy"));
 
         unit4Questions.add(new Question(
-                "Which protein inhibits the cell cycle until DNA is properly replicated?",
-                "Cyclin", "CDK", "p53", "MPF",
-                "C", 4, 3004, "medium"));
+                "Compute ∫ cos(x) dx.",
+                "sin(x) + C", "-sin(x) + C", "cos(x) + C", "-cos(x) + C",
+                "A", 4, 3004, "easy"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling occurs when a cell targets itself?",
-                "Paracrine", "Endocrine", "Autocrine", "Synaptic",
-                "C", 4, 3005, "medium"));
+                "Find ∫ sin(3x) dx.",
+                "-1/3 cos(3x) + C", "1/3 cos(3x) + C", "-3 cos(3x) + C", "3 cos(3x) + C",
+                "A", 4, 3005, "medium"));
 
         unit4Questions.add(new Question(
-                "Which type of chemical messenger is transported through the bloodstream to distant target cells?",
-                "Endocrine signal", "Paracrine signal", "Autocrine signal", "Synaptic signal",
-                "A", 4, 3006, "medium"));
+                "Evaluate ∫0^π sin(x) dx.",
+                "2", "0", "1", "-1",
+                "A", 4, 3006, "easy"));
 
         unit4Questions.add(new Question(
-                "During which phase of mitosis do sister chromatids separate?",
-                "Prophase", "Metaphase", "Anaphase", "Telophase",
-                "C", 4, 3007, "easy"));
+                "Compute ∫(1/x) dx.",
+                "ln|x| + C", "1/x + C", "x + C", "-1/x + C",
+                "A", 4, 3007, "easy"));
 
         unit4Questions.add(new Question(
-                "Which molecule forms a complex with cyclins to activate the cell cycle?",
-                "MPF", "CDK", "p53", "RAS",
-                "B", 4, 3008, "medium"));
+                "Find ∫ sec^2(x) dx.",
+                "tan(x) + C", "sec(x) + C", "cos(x) + C", "-tan(x) + C",
+                "A", 4, 3008, "easy"));
 
         unit4Questions.add(new Question(
-                "Which type of receptor is located in the plasma membrane and activates a G-protein?",
-                "G-protein coupled receptor", "Tyrosine kinase receptor", "Ligand-gated ion channel", "Intracellular receptor",
+                "Evaluate ∫(2x^3 - x) dx.",
+                "x^4/2 - x^2/2 + C", "x^4/2 - x + C", "x^4 - x^2 + C", "x^4 - x + C",
                 "A", 4, 3009, "medium"));
 
         unit4Questions.add(new Question(
-                "Which process ensures that damaged or mutated cells do not divide?",
-                "Apoptosis", "Mitosis", "Meiosis", "Signal transduction",
+                "Compute ∫(3x^2 + 2x + 1) dx.",
+                "x^3 + x^2 + x + C", "x^3 + 2x^2 + x + C", "3x^3 + x^2 + x + C", "x^3 + x^2 + C",
                 "A", 4, 3010, "medium"));
 
         unit4Questions.add(new Question(
-                "Which second messenger is commonly activated by G-protein coupled receptors?",
-                "cAMP", "ATP", "Calcium ions", "IP3",
-                "A", 4, 3011, "medium"));
+                "Evaluate ∫0^1 (4x) dx.",
+                "2", "1", "4", "0",
+                "A", 4, 3011, "easy"));
 
         unit4Questions.add(new Question(
-                "Which phase of the cell cycle immediately follows mitosis?",
-                "G1 phase", "S phase", "G2 phase", "Cytokinesis",
-                "A", 4, 3012, "easy"));
+                "Compute ∫ e^(2x) dx.",
+                "1/2 e^(2x) + C", "e^(2x) + C", "2 e^(2x) + C", "ln(2x) + C",
+                "A", 4, 3012, "medium"));
 
         unit4Questions.add(new Question(
-                "Which type of receptor directly phosphorylates tyrosine residues on itself or other proteins?",
-                "G-protein coupled receptor", "Ligand-gated ion channel", "Tyrosine kinase receptor", "Intracellular receptor",
-                "C", 4, 3013, "medium"));
+                "Find ∫(x^2 + 1/x) dx.",
+                "x^3/3 + ln|x| + C", "x^3/3 + x + C", "x^2/2 + ln|x| + C", "x^3 + ln(x) + C",
+                "A", 4, 3013, "medium"));
 
         unit4Questions.add(new Question(
-                "Which stage of mitosis is characterized by the breakdown of the nuclear envelope and condensation of chromosomes?",
-                "Prophase", "Metaphase", "Anaphase", "Telophase",
-                "A", 4, 3014, "easy"));
+                "Evaluate ∫ sin^2(x) dx using power-reduction formula.",
+                "x/2 - sin(2x)/4 + C", "-x/2 + sin(2x)/4 + C", "sin^2(x)/2 + C", "-cos(2x)/4 + C",
+                "A", 4, 3014, "hard"));
 
         unit4Questions.add(new Question(
-                "Which signaling pathway often results in changes in gene expression?",
-                "Ion channel signaling", "Protein kinase cascade", "Autocrine signaling", "Apoptotic signaling",
-                "B", 4, 3015, "medium"));
+                "Compute ∫ cos^2(x) dx using power-reduction formula.",
+                "x/2 + sin(2x)/4 + C", "-x/2 + sin(2x)/4 + C", "cos^2(x)/2 + C", "-cos(2x)/4 + C",
+                "A", 4, 3015, "hard"));
 
         unit4Questions.add(new Question(
-                "Which cyclin-CDK complex triggers the cell’s entry into mitosis?",
-                "G1/S cyclin-CDK", "S cyclin-CDK", "M cyclin-CDK (MPF)", "G2 cyclin-CDK",
-                "C", 4, 3016, "medium"));
+                "Find ∫0^π x sin(x) dx using integration by parts.",
+                "π", "0", "2", "1",
+                "A", 4, 3016, "hard"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling occurs at a synapse between two neurons?",
-                "Paracrine", "Endocrine", "Autocrine", "Synaptic",
-                "D", 4, 3017, "medium"));
+                "Evaluate ∫(x e^x) dx using integration by parts.",
+                "x e^x - e^x + C", "e^x - x e^x + C", "x e^x + e^x + C", "e^x + C",
+                "A", 4, 3017, "hard"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint prevents the cell from entering anaphase until all chromosomes are properly attached to the spindle?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
-                "C", 4, 3018, "medium"));
+                "Compute ∫(ln(x)) dx using integration by parts.",
+                "x ln(x) - x + C", "ln(x) + C", "x ln(x) + C", "1/x + C",
+                "A", 4, 3018, "hard"));
 
         unit4Questions.add(new Question(
-                "Which protein kinase is activated by cyclin to promote progression through the cell cycle?",
-                "CDK", "p53", "RAS", "G-protein",
-                "A", 4, 3019, "medium"));
+                "Find ∫0^1 (3x^2 + 4x + 1) dx.",
+                "3", "2", "4", "5",
+                "A", 4, 3019, "easy"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling involves local regulators diffusing to nearby cells?",
-                "Paracrine", "Endocrine", "Autocrine", "Synaptic",
+                "Evaluate ∫(5x^4 - 2x^2) dx.",
+                "x^5 - 2x^3/3 + C", "x^5 - x^3 + C", "5x^5/4 - x^2 + C", "x^5 + C",
                 "A", 4, 3020, "medium"));
 
         unit4Questions.add(new Question(
-                "Which phase of the cell cycle is primarily focused on cell growth and preparation for DNA replication?",
-                "G1 phase", "S phase", "G2 phase", "M phase",
-                "A", 4, 3021, "easy"));
+                "Compute ∫(2x+3)/(x^2+3x+2) dx using partial fractions.",
+                "ln|x+1| - ln|x+2| + C", "ln|x+2| - ln|x+1| + C", "ln|x^2+3x+2| + C", "1/(x+1) - 1/(x+2) + C",
+                "A", 4, 3021, "hard"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint assesses whether all DNA has been replicated correctly before mitosis?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
-                "B", 4, 3022, "medium"));
+                "Find ∫(cos(x)/sin^2(x)) dx.",
+                "-1/sin(x) + C", "1/sin(x) + C", "-cos(x) + C", "ln|sin(x)| + C",
+                "A", 4, 3022, "hard"));
 
         unit4Questions.add(new Question(
-                "Which molecule serves as a second messenger in many signal transduction pathways?",
-                "cAMP", "ATP", "DNA", "Glucose",
+                "Evaluate ∫ e^(3x) dx.",
+                "1/3 e^(3x) + C", "3 e^(3x) + C", "e^(3x) + C", "ln(3x) + C",
                 "A", 4, 3023, "medium"));
 
         unit4Questions.add(new Question(
-                "Which protein complex triggers the onset of anaphase by degrading cohesins?",
-                "APC/C", "Cyclin-CDK", "p53", "RAS",
-                "A", 4, 3024, "medium"));
+                "Compute ∫0^1 x^2 dx.",
+                "1/3", "1/2", "1", "2/3",
+                "A", 4, 3024, "easy"));
 
         unit4Questions.add(new Question(
-                "Which type of cell signaling involves the secretion of hormones into the bloodstream?",
-                "Paracrine", "Endocrine", "Autocrine", "Synaptic",
-                "B", 4, 3025, "medium"));
+                "Evaluate ∫(2/x) dx.",
+                "2 ln|x| + C", "ln|x| + C", "2/x + C", "x^2 + C",
+                "A", 4, 3025, "easy"));
 
         unit4Questions.add(new Question(
-                "Which stage of mitosis is characterized by chromosomes lining up at the metaphase plate?",
-                "Prophase", "Metaphase", "Anaphase", "Telophase",
-                "B", 4, 3026, "easy"));
+                "Find ∫(3x^2 + 4x + 5) dx.",
+                "x^3 + 2x^2 + 5x + C", "x^3 + 2x^2 + 4x + C", "3x^3 + 4x^2 + 5x + C", "x^3 + 4x^2 + 5x + C",
+                "A", 4, 3026, "medium"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint prevents cells with DNA damage from entering S phase?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "Cytokinesis checkpoint",
-                "A", 4, 3027, "medium"));
+                "Compute ∫(1/(x^2+1)) dx.",
+                "arctan(x) + C", "ln|x| + C", "1/(x^2+1) + C", "-arctan(x) + C",
+                "A", 4, 3027, "easy"));
 
         unit4Questions.add(new Question(
-                "Which enzyme removes phosphate groups from proteins in signal transduction pathways?",
-                "Kinase", "Phosphatase", "Cyclase", "Ligase",
-                "B", 4, 3028, "medium"));
+                "Evaluate ∫0^π/2 sin^2(x) dx.",
+                "π/4", "π/2", "1/2", "1",
+                "A", 4, 3028, "medium"));
 
         unit4Questions.add(new Question(
-                "Which cell cycle regulatory protein accumulates in response to DNA damage and can initiate apoptosis?",
-                "Cyclin", "CDK", "p53", "MPF",
-                "C", 4, 3029, "medium"));
+                "Compute ∫0^π/2 cos^2(x) dx.",
+                "π/4", "π/2", "1/2", "1",
+                "A", 4, 3029, "medium"));
 
         unit4Questions.add(new Question(
-                "Which type of receptor changes shape and phosphorylates itself to activate signaling cascades?",
-                "G-protein coupled receptor", "Tyrosine kinase receptor", "Ion channel receptor", "Intracellular receptor",
-                "B", 4, 3030, "medium"));
+                "Find ∫ x e^(2x) dx using integration by parts.",
+                "1/2 x e^(2x) - 1/4 e^(2x) + C", "x e^(2x) - e^(2x) + C", "e^(2x)/2 + C", "x e^(2x)/2 + C",
+                "A", 4, 3030, "hard"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling involves a cell responding to signals it produces itself?",
-                "Paracrine", "Endocrine", "Autocrine", "Synaptic",
-                "C", 4, 3031, "medium"));
+                "Evaluate ∫ ln(x)/x dx.",
+                "1/2 (ln(x))^2 + C", "ln(x) + C", "x ln(x) - x + C", "ln(x)/x + C",
+                "A", 4, 3031, "hard"));
 
         unit4Questions.add(new Question(
-                "Which phase of the cell cycle includes the mitotic spindle assembly and separation of sister chromatids?",
-                "G1 phase", "S phase", "M phase", "G2 phase",
-                "C", 4, 3032, "easy"));
+                "Compute ∫0^1 (4x^3 + 2x) dx.",
+                "3", "2", "4", "1",
+                "A", 4, 3032, "easy"));
 
         unit4Questions.add(new Question(
-                "Which protein kinase is responsible for activating proteins that initiate mitosis?",
-                "CDK", "MPF", "p53", "RAS",
-                "B", 4, 3033, "medium"));
+                "Evaluate ∫(x^2 - 5x + 6) dx.",
+                "x^3/3 - 5x^2/2 + 6x + C", "x^3 - 5x^2 + 6x + C", "x^3/3 - 5x^2 + 6x + C", "x^2 - 5x + 6 + C",
+                "A", 4, 3033, "medium"));
 
         unit4Questions.add(new Question(
-                "Which type of ligand binds to intracellular receptors rather than cell-surface receptors?",
-                "Hydrophilic", "Hydrophobic", "Ionic", "Polar",
-                "B", 4, 3034, "medium"));
+                "Compute ∫ e^(x) sin(x) dx using integration by parts.",
+                "1/2 e^x(sin(x) - cos(x)) + C", "-1/2 e^x(sin(x) - cos(x)) + C", "e^x sin(x) + C", "e^x cos(x) + C",
+                "A", 4, 3034, "hard"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling occurs when neurons release neurotransmitters into a synapse?",
-                "Paracrine", "Endocrine", "Autocrine", "Synaptic",
-                "D", 4, 3035, "medium"));
+                "Evaluate ∫1/(x√(x^2-1)) dx.",
+                "arcsec(x) + C", "arccos(x) + C", "arcsin(x) + C", "ln|x + √(x^2-1)| + C",
+                "A", 4, 3035, "hard"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint ensures that all chromosomes are properly attached to spindle fibers before anaphase begins?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
-                "C", 4, 3036, "medium"));
+                "Compute ∫0^2 (2x^3 - x) dx.",
+                "3", "4", "2", "1",
+                "A", 4, 3036, "medium"));
 
         unit4Questions.add(new Question(
-                "Which second messenger is produced from ATP by adenylyl cyclase after G-protein activation?",
-                "cAMP", "IP3", "DAG", "Ca2+",
-                "A", 4, 3037, "medium"));
+                "Evaluate ∫0^1 (x^2 + 2x + 1) dx.",
+                "7/3", "2", "5/3", "3",
+                "A", 4, 3037, "easy"));
 
         unit4Questions.add(new Question(
-                "Which protein complex degrades cyclins to regulate cell cycle progression?",
-                "APC/C", "CDK", "MPF", "p53",
+                "Find ∫(x^3 - 3x^2 + 2x) dx.",
+                "x^4/4 - x^3 + x^2 + C", "x^4/4 - x^2 + C", "x^3/3 - x^2 + C", "x^4 - x^3 + C",
                 "A", 4, 3038, "medium"));
 
         unit4Questions.add(new Question(
-                "Which type of receptor transmits signals by opening or closing ion channels in the membrane?",
-                "G-protein coupled receptor", "Ligand-gated ion channel", "Tyrosine kinase receptor", "Intracellular receptor",
-                "B", 4, 3039, "medium"));
+                "Compute ∫(1/(1+x^2)) dx.",
+                "arctan(x) + C", "ln|x| + C", "1/(1+x^2) + C", "-arctan(x) + C",
+                "A", 4, 3039, "easy"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling molecule can diffuse through the plasma membrane to bind intracellular receptors?",
-                "Hydrophilic ligand", "Hydrophobic ligand", "Ionic ligand", "Polar ligand",
-                "B", 4, 3040, "medium"));
+                "Evaluate ∫0^1 (3x^2 + 4x + 5) dx.",
+                "11/2", "12/2", "10/2", "9/2",
+                "A", 4, 3040, "easy"));
 
         unit4Questions.add(new Question(
-                "Which phase of the cell cycle is responsible for cell growth and preparation for DNA replication?",
-                "G1 phase", "S phase", "G2 phase", "M phase",
-                "A", 4, 3041, "easy"));
+                "Compute ∫(x^2 e^x) dx using integration by parts.",
+                "x^2 e^x - 2 ∫ x e^x dx + C", "x^2 e^x + C", "x e^x + C", "e^x + C",
+                "A", 4, 3041, "hard"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint prevents cells with unreplicated or damaged DNA from entering mitosis?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "Cytokinesis checkpoint",
-                "B", 4, 3042, "medium"));
+                "Find ∫(x/(x^2+1)) dx.",
+                "1/2 ln|x^2+1| + C", "ln|x| + C", "1/(x^2+1) + C", "x^2/2 + C",
+                "A", 4, 3042, "medium"));
 
         unit4Questions.add(new Question(
-                "Which enzyme is responsible for adding phosphate groups to proteins during signal transduction?",
-                "Phosphatase", "Kinase", "Cyclase", "Ligase",
-                "B", 4, 3043, "medium"));
+                "Evaluate ∫0^π/2 x cos(x) dx using integration by parts.",
+                "1", "0", "π/2", "π",
+                "C", 4, 3043, "hard"));
 
         unit4Questions.add(new Question(
-                "Which protein complex triggers separation of sister chromatids at the metaphase-anaphase transition?",
-                "MPF", "Cyclin-CDK", "APC/C", "p53",
-                "C", 4, 3044, "medium"));
+                "Compute ∫ sin^3(x) dx.",
+                "-cos(x) + cos^3(x)/3 + C", "cos(x) - cos^3(x)/3 + C", "-sin(x) + sin^3(x)/3 + C", "sin(x) - sin^3(x)/3 + C",
+                "A", 4, 3044, "hard"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling allows a hormone to affect distant cells in the body?",
-                "Autocrine", "Paracrine", "Endocrine", "Synaptic",
-                "C", 4, 3045, "medium"));
+                "Find ∫0^2 (4x^3 - 2x^2 + x) dx.",
+                "8", "7", "6", "9",
+                "A", 4, 3045, "medium"));
 
         unit4Questions.add(new Question(
-                "During which phase of mitosis does the nuclear envelope re-form around separated chromosomes?",
-                "Prophase", "Metaphase", "Anaphase", "Telophase",
-                "D", 4, 3046, "easy"));
+                "Evaluate ∫ e^(2x) sin(x) dx using integration by parts.",
+                "1/5 e^(2x) (2 sin(x) - cos(x)) + C", "-1/5 e^(2x)(2 sin(x) - cos(x)) + C", "e^(2x) sin(x) + C", "e^(2x) cos(x) + C",
+                "A", 4, 3046, "hard"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint ensures that all spindle fibers are properly attached before sister chromatids separate?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
-                "C", 4, 3047, "medium"));
+                "Compute ∫1/√(1-x^2) dx.",
+                "arcsin(x) + C", "arccos(x) + C", "arctan(x) + C", "ln|x + √(1-x^2)| + C",
+                "A", 4, 3047, "medium"));
 
         unit4Questions.add(new Question(
-                "Which second messenger is released from the ER to increase cytosolic calcium levels?",
-                "cAMP", "IP3", "DAG", "ATP",
-                "B", 4, 3048, "medium"));
+                "Evaluate ∫0^1 x ln(x) dx using integration by parts.",
+                "-1/4", "1/4", "-1/2", "1/2",
+                "A", 4, 3048, "hard"));
 
         unit4Questions.add(new Question(
-                "Which cyclin-CDK complex is critical for triggering the S phase?",
-                "G1/S cyclin-CDK", "S cyclin-CDK", "M cyclin-CDK", "G2 cyclin-CDK",
+                "Compute ∫(x^2 + 2x + 3) dx.",
+                "x^3/3 + x^2 + 3x + C", "x^3/3 + 2x^2 + 3x + C", "x^2 + 2x + 3 + C", "x^3 + x^2 + 3x + C",
                 "A", 4, 3049, "medium"));
 
         unit4Questions.add(new Question(
-                "Which type of receptor is activated when a ligand binds and causes dimerization and autophosphorylation?",
-                "G-protein coupled receptor", "Tyrosine kinase receptor", "Ion channel receptor", "Intracellular receptor",
-                "B", 4, 3050, "medium"));
+                "Find ∫(1/(x^2-1)) dx using partial fractions.",
+                "1/2 ln| (x-1)/(x+1) | + C", "ln|x-1| - ln|x+1| + C", "ln|x+1| - ln|x-1| + C", "1/(x-1) - 1/(x+1) + C",
+                "A", 4, 3050, "hard"));
 
         unit4Questions.add(new Question(
-                "Which protein acts as a tumor suppressor by halting the cell cycle in response to DNA damage?",
-                "Cyclin", "CDK", "p53", "MPF",
-                "C", 4, 3051, "medium"));
+                "Evaluate ∫0^1 x^3 dx.",
+                "1/4", "1/3", "1/2", "1",
+                "A", 4, 3051, "easy"));
 
         unit4Questions.add(new Question(
-                "Which signaling type allows a cell to communicate with itself to regulate its own activity?",
-                "Autocrine", "Paracrine", "Endocrine", "Synaptic",
+                "Compute ∫(x^2+1)^2 dx.",
+                "x^5/5 + 2x^3/3 + x + C", "x^4/4 + x^2 + C", "x^5/5 + x^3 + x + C", "x^5/5 + x^3/3 + x + C",
                 "A", 4, 3052, "medium"));
 
         unit4Questions.add(new Question(
-                "Which phase of mitosis involves the alignment of chromosomes along the metaphase plate?",
-                "Prophase", "Metaphase", "Anaphase", "Telophase",
-                "B", 4, 3053, "easy"));
+                "Find ∫0^π sin(x) cos(x) dx.",
+                "1/2", "0", "1", "-1/2",
+                "A", 4, 3053, "medium"));
 
         unit4Questions.add(new Question(
-                "Which protein complex degrades cyclins to control progression through the cell cycle?",
-                "CDK", "APC/C", "MPF", "p53",
-                "B", 4, 3054, "medium"));
+                "Evaluate ∫(x^2 - 4x + 3) dx.",
+                "x^3/3 - 2x^2 + 3x + C", "x^3/3 - 4x^2 + 3x + C", "x^2 - 4x + 3 + C", "x^3 - 4x^2 + 3x + C",
+                "A", 4, 3054, "medium"));
 
         unit4Questions.add(new Question(
-                "Which signaling pathway typically ends with a kinase cascade that activates transcription factors?",
-                "Ion channel signaling", "Protein kinase cascade", "Autocrine signaling", "Apoptotic signaling",
-                "B", 4, 3055, "medium"));
+                "Compute ∫ x e^(3x) dx using integration by parts.",
+                "1/3 x e^(3x) - 1/9 e^(3x) + C", "x e^(3x) - e^(3x) + C", "x e^(3x)/3 + C", "e^(3x) + C",
+                "A", 4, 3055, "hard"));
 
         unit4Questions.add(new Question(
-                "Which type of receptor opens a channel in response to ligand binding, allowing ions to flow across the membrane?",
-                "G-protein coupled receptor", "Ligand-gated ion channel", "Tyrosine kinase receptor", "Intracellular receptor",
-                "B", 4, 3056, "medium"));
+                "Find ∫0^1 (6x^2 - 4x + 2) dx.",
+                "4", "3", "5", "2",
+                "A", 4, 3056, "easy"));
 
         unit4Questions.add(new Question(
-                "Which second messenger is formed from phosphatidylinositol bisphosphate (PIP2) in response to receptor activation?",
-                "cAMP", "DAG and IP3", "ATP", "Calcium",
-                "B", 4, 3057, "medium"));
+                "Evaluate ∫(cos(x)/sin^3(x)) dx.",
+                "-1/(2 sin^2(x)) + C", "1/(2 sin^2(x)) + C", "-cos(x) + C", "ln|sin(x)| + C",
+                "A", 4, 3057, "hard"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint prevents a cell from proceeding to anaphase if chromosomes are not properly attached to spindle microtubules?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
-                "C", 4, 3058, "medium"));
+                "Compute ∫0^π x^2 dx.",
+                "π^3/3", "π^2/2", "π^3/2", "π^3/6",
+                "A", 4, 3058, "medium"));
 
         unit4Questions.add(new Question(
-                "Which kinase is directly activated by cyclin binding to drive cell cycle progression?",
-                "CDK", "MPF", "p53", "RAS",
-                "A", 4, 3059, "medium"));
+                "Find ∫(1/(x√(x^2+1))) dx.",
+                "arcsec(x) + C", "arcsinh(x) + C", "arctan(x) + C", "ln|x+√(x^2+1)| + C",
+                "D", 4, 3059, "hard"));
 
         unit4Questions.add(new Question(
-                "Which phase of the cell cycle involves preparation for mitosis by producing spindle fibers and other mitotic structures?",
-                "G1 phase", "S phase", "G2 phase", "M phase",
-                "C", 4, 3060, "medium"));
+                "Evaluate ∫(2x^3 - 5x + 4) dx.",
+                "x^4/2 - 5x^2/2 + 4x + C", "x^4/2 - 5x^2 + 4x + C", "2x^4 - 5x^2 + 4x + C", "x^4 - 5x^2 + 4x + C",
+                "A", 4, 3060, "medium"));
 
         unit4Questions.add(new Question(
-                "Which protein acts as a checkpoint control to ensure DNA replication is complete before mitosis?",
-                "Cyclin", "CDK", "p53", "MPF",
-                "C", 4, 3061, "medium"));
+                "Compute ∫0^2 (x^3 - x) dx.",
+                "0", "2", "-2", "1",
+                "A", 4, 3061, "medium"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling involves neurotransmitters being released into a synapse to communicate with another neuron?",
-                "Paracrine", "Endocrine", "Autocrine", "Synaptic",
-                "D", 4, 3062, "medium"));
+                "Find ∫(x^2/(x+1)) dx using long division.",
+                "1/2 x^2 - x + ln|x+1| + C", "x - 1/2 x^2 + ln|x+1| + C", "x^2/(2(x+1)) + C", "x^2/2 + ln|x+1| + C",
+                "A", 4, 3062, "hard"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint ensures that a cell does not enter S phase with damaged DNA?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "Cytokinesis checkpoint",
+                "Evaluate ∫0^π/4 tan(x) dx.",
+                "-ln|cos(x)| from 0 to π/4", "ln|sin(x)| from 0 to π/4", "tan(x) from 0 to π/4", "sec(x) from 0 to π/4",
                 "A", 4, 3063, "medium"));
 
         unit4Questions.add(new Question(
-                "Which second messenger activates protein kinase A (PKA) in response to hormone binding?",
-                "cAMP", "DAG", "IP3", "Calcium",
-                "A", 4, 3064, "medium"));
+                "Compute ∫(x^2 e^(x^2)) dx using substitution.",
+                "1/2 e^(x^2) + C", "e^(x^2) + C", "x e^(x^2) + C", "2 e^(x^2) + C",
+                "A", 4, 3064, "hard"));
 
         unit4Questions.add(new Question(
-                "Which type of receptor is intracellular and binds to small hydrophobic ligands like steroid hormones?",
-                "G-protein coupled receptor", "Tyrosine kinase receptor", "Ion channel receptor", "Intracellular receptor",
-                "D", 4, 3065, "medium"));
+                "Find ∫(3x^2 - 4x + 1) dx.",
+                "x^3 - 2x^2 + x + C", "x^3 - 4x^2 + x + C", "3x^3 - 2x^2 + x + C", "x^3 - 2x^2 + 2x + C",
+                "A", 4, 3065, "medium"));
 
         unit4Questions.add(new Question(
-                "Which phase of mitosis involves the condensation of chromosomes and the breakdown of the nuclear envelope?",
-                "Prophase", "Metaphase", "Anaphase", "Telophase",
-                "A", 4, 3066, "easy"));
+                "Evaluate ∫ e^(x) cos(x) dx using integration by parts.",
+                "1/2 e^x (cos(x) + sin(x)) + C", "-1/2 e^x (cos(x) + sin(x)) + C", "e^x cos(x) + C", "e^x sin(x) + C",
+                "A", 4, 3066, "hard"));
 
         unit4Questions.add(new Question(
-                "Which cyclin-CDK complex promotes the G2 to M phase transition?",
-                "G1/S cyclin-CDK", "S cyclin-CDK", "M cyclin-CDK (MPF)", "G2 cyclin-CDK",
-                "C", 4, 3067, "medium"));
+                "Compute ∫0^1 x/(x^2 + 1) dx using substitution.",
+                "1/2 ln(2)", "ln(2)", "1/2 ln(1)", "ln(1)",
+                "A", 4, 3067, "medium"));
 
         unit4Questions.add(new Question(
-                "Which protein complex degrades securin to allow separation of sister chromatids?",
-                "APC/C", "CDK", "MPF", "p53",
-                "A", 4, 3068, "medium"));
+                "Find ∫0^π sin(x) dx.",
+                "2", "1", "0", "-2",
+                "A", 4, 3068, "easy"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling involves local regulators affecting nearby cells without entering the bloodstream?",
-                "Paracrine", "Endocrine", "Autocrine", "Synaptic",
-                "A", 4, 3069, "medium"));
+                "Compute ∫(1/(1+x^2)) dx.",
+                "arctan(x) + C", "arcsin(x) + C", "ln|x| + C", "-arctan(x) + C",
+                "A", 4, 3069, "easy"));
 
         unit4Questions.add(new Question(
-                "Which type of receptor transduces extracellular signals via G-proteins to activate intracellular pathways?",
-                "G-protein coupled receptor", "Tyrosine kinase receptor", "Ion channel receptor", "Intracellular receptor",
+                "Evaluate ∫0^1 (x^4 - 2x^2 + 1) dx.",
+                "1/5 - 2/3 + 1 = 8/15", "1/5 - 1 + 1 = 1/5", "1 - 2/3 + 1 = 4/3", "1/4 - 2/3 + 1 = 7/12",
                 "A", 4, 3070, "medium"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint ensures that spindle fibers are properly attached before sister chromatids separate?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
-                "C", 4, 3071, "medium"));
+                "Compute ∫(cos(x)/√(1-sin^2(x))) dx.",
+                "1 + C", "-1 + C", "cos(x) + C", "sin(x) + C",
+                "A", 4, 3071, "hard"));
 
         unit4Questions.add(new Question(
-                "Which second messenger is released from the ER in response to IP3 signaling to increase cytoplasmic calcium?",
-                "cAMP", "DAG", "IP3", "Calcium ions",
-                "D", 4, 3072, "medium"));
+                "Find ∫0^1 x^3 dx.",
+                "1/4", "1/3", "1/2", "1",
+                "A", 4, 3072, "easy"));
 
         unit4Questions.add(new Question(
-                "Which signaling type allows a cell to regulate its own activity by responding to the molecules it secretes?",
-                "Autocrine", "Paracrine", "Endocrine", "Synaptic",
+                "Evaluate ∫(x^2 + 3x + 2) dx.",
+                "x^3/3 + 3x^2/2 + 2x + C", "x^3/3 + x^2 + 2x + C", "x^3 + 3x^2 + 2x + C", "x^2 + 3x + 2 + C",
                 "A", 4, 3073, "medium"));
 
         unit4Questions.add(new Question(
-                "Which type of receptor activates a kinase cascade that ultimately activates transcription factors?",
-                "G-protein coupled receptor", "Tyrosine kinase receptor", "Ion channel receptor", "Intracellular receptor",
-                "B", 4, 3074, "medium"));
+                "Compute ∫0^π/2 x sin(x) dx using integration by parts.",
+                "1", "0", "π/2", "π",
+                "C", 4, 3074, "hard"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint monitors DNA damage and can trigger apoptosis if damage is irreparable?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
+                "Find ∫(x^3 - x) dx.",
+                "x^4/4 - x^2/2 + C", "x^4/4 - x + C", "x^3/3 - x^2 + C", "x^4 - x^2 + C",
                 "A", 4, 3075, "medium"));
 
         unit4Questions.add(new Question(
-                "Which molecule forms a complex with cyclin to drive progression into mitosis?",
-                "CDK", "MPF", "p53", "RAS",
-                "B", 4, 3076, "medium"));
+                "Evaluate ∫ e^(2x) dx.",
+                "1/2 e^(2x) + C", "e^(2x) + C", "2 e^(2x) + C", "ln(2x) + C",
+                "A", 4, 3076, "medium"));
 
         unit4Questions.add(new Question(
-                "Which stage of mitosis involves separation of sister chromatids toward opposite poles?",
-                "Prophase", "Metaphase", "Anaphase", "Telophase",
-                "C", 4, 3077, "easy"));
+                "Compute ∫0^1 (2x+3) dx.",
+                "3", "2", "4", "5",
+                "A", 4, 3077, "easy"));
 
         unit4Questions.add(new Question(
-                "Which signaling pathway often involves second messengers like cAMP and kinase cascades to alter cellular responses?",
-                "Ion channel signaling", "Protein kinase cascade", "Autocrine signaling", "Apoptotic signaling",
-                "B", 4, 3078, "medium"));
+                "Find ∫(x^2 - 4) dx.",
+                "x^3/3 - 4x + C", "x^3/3 - 4 + C", "x^2 - 4x + C", "x^3 - 4x + C",
+                "A", 4, 3078, "medium"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint prevents cells from entering anaphase if chromosomes are not properly aligned on the metaphase plate?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
-                "C", 4, 3079, "medium"));
+                "Evaluate ∫0^π/2 cos(x) dx.",
+                "1", "0", "1/2", "-1",
+                "A", 4, 3079, "easy"));
 
         unit4Questions.add(new Question(
-                "Which protein inhibits the cell cycle if DNA damage is detected during G1 phase?",
-                "Cyclin", "CDK", "p53", "MPF",
-                "C", 4, 3080, "medium"));
+                "Compute ∫ x^2 ln(x) dx using integration by parts.",
+                "x^3 ln(x)/3 - x^3/9 + C", "x^3 ln(x)/3 + x^3/9 + C", "x^2 ln(x) - x^2/2 + C", "x^3 ln(x) - x^3/3 + C",
+                "A", 4, 3080, "hard"));
 
         unit4Questions.add(new Question(
-                "Which phase of mitosis involves the reformation of the nuclear envelope around separated chromosomes?",
-                "Prophase", "Metaphase", "Anaphase", "Telophase",
-                "D", 4, 3081, "easy"));
+                "Evaluate ∫ (2x + 1)^5 dx.",
+                "(2x + 1)^6 / 12 + C", "(2x + 1)^6 / 6 + C", "(2x + 1)^5 / 10 + C", "(2x + 1)^6 / 2 + C",
+                "A", 4, 3081, "medium"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling molecule binds to receptors on the cell surface to trigger a cascade inside the cell?",
-                "Hydrophobic ligand", "Hydrophilic ligand", "Steroid hormone", "Intracellular receptor ligand",
-                "B", 4, 3082, "medium"));
+                "Compute ∫0^1 x e^(x^2) dx using substitution.",
+                "1/2 (e - 1)", "e - 1", "1/2 (e + 1)", "e + 1/2",
+                "A", 4, 3082, "hard"));
 
         unit4Questions.add(new Question(
-                "Which second messenger is produced when phospholipase C cleaves PIP2?",
-                "cAMP", "IP3 and DAG", "Calcium ions", "ATP",
-                "B", 4, 3083, "medium"));
+                "Find ∫ (1/(x^2 + 4)) dx.",
+                "1/2 arctan(x/2) + C", "arctan(x/4) + C", "2 arctan(x/2) + C", "1/4 arctan(x/4) + C",
+                "A", 4, 3083, "medium"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint prevents the cell from entering mitosis if DNA replication is incomplete?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
-                "B", 4, 3084, "medium"));
+                "Evaluate ∫0^2 (3x^2 + 2x) dx.",
+                "12", "10", "8", "14",
+                "A", 4, 3084, "easy"));
 
         unit4Questions.add(new Question(
-                "Which kinase becomes active when bound to cyclin to drive cell cycle progression?",
-                "Phosphatase", "CDK", "p53", "APC/C",
-                "B", 4, 3085, "medium"));
+                "Compute ∫ e^x / (1 + e^x) dx using substitution.",
+                "ln|1 + e^x| + C", "e^x + C", "ln|e^x| + C", "1/(1 + e^x) + C",
+                "A", 4, 3085, "hard"));
 
         unit4Questions.add(new Question(
-                "Which type of receptor directly opens an ion channel when a ligand binds?",
-                "G-protein coupled receptor", "Tyrosine kinase receptor", "Ligand-gated ion channel", "Intracellular receptor",
-                "C", 4, 3086, "medium"));
+                "Find ∫ (cos(x) / (1 + sin(x))) dx.",
+                "ln|1 + sin(x)| + C", "-ln|1 + sin(x)| + C", "ln|cos(x)| + C", "-ln|cos(x)| + C",
+                "A", 4, 3086, "hard"));
 
         unit4Questions.add(new Question(
-                "Which cyclin-CDK complex is responsible for triggering DNA synthesis during S phase?",
-                "G1/S cyclin-CDK", "S cyclin-CDK", "M cyclin-CDK", "G2 cyclin-CDK",
+                "Compute ∫0^1 (x^3 - x^2 + x) dx.",
+                "1/4", "1/3", "1/2", "2/3",
                 "A", 4, 3087, "medium"));
 
         unit4Questions.add(new Question(
-                "Which signaling pathway often culminates in activation of transcription factors to alter gene expression?",
-                "Ion channel signaling", "Protein kinase cascade", "Autocrine signaling", "Synaptic signaling",
-                "B", 4, 3088, "medium"));
+                "Evaluate ∫ (x^2 - 1)/(x - 1) dx using algebraic simplification.",
+                "x + 1 + C", "x - 1 + C", "x^2 + C", "x^2 - 1 + C",
+                "A", 4, 3088, "medium"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling allows a cell to respond to signals it secretes itself?",
-                "Autocrine", "Paracrine", "Endocrine", "Synaptic",
-                "A", 4, 3089, "medium"));
+                "Compute ∫ (2x - 3)/(x^2 - 3x + 2) dx using partial fractions.",
+                "2 ln|x - 2| - ln|x - 1| + C", "ln|x - 2| - 2 ln|x - 1| + C", "ln|x - 1| - ln|x - 2| + C", "2 ln|x - 1| - ln|x - 2| + C",
+                "A", 4, 3089, "hard"));
 
         unit4Questions.add(new Question(
-                "Which protein complex triggers degradation of securin to allow sister chromatid separation?",
-                "APC/C", "MPF", "CDK", "p53",
+                "Find ∫0^π sin^3(x) dx.",
+                "2/3", "1/2", "1/3", "3/2",
                 "A", 4, 3090, "medium"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint monitors proper spindle attachment before allowing anaphase to proceed?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
-                "C", 4, 3091, "medium"));
+                "Evaluate ∫ (sec^2(x) / (1 + tan(x))) dx.",
+                "ln|1 + tan(x)| + C", "-ln|1 + tan(x)| + C", "tan(x) + C", "1/(1 + tan(x)) + C",
+                "A", 4, 3091, "hard"));
 
         unit4Questions.add(new Question(
-                "Which type of receptor is found inside the cell and binds to steroid hormones?",
-                "G-protein coupled receptor", "Tyrosine kinase receptor", "Ligand-gated ion channel", "Intracellular receptor",
-                "D", 4, 3092, "medium"));
+                "Compute ∫ (x^2 + 2x + 1)/(x + 1) dx.",
+                "x^2 + 2x + C", "x^2 + x + C", "x^2 + x + 1 + C", "x^2 + 2x + 1 + C",
+                "A", 4, 3092, "medium"));
 
         unit4Questions.add(new Question(
-                "Which phase of mitosis involves chromosomes lining up along the metaphase plate?",
-                "Prophase", "Metaphase", "Anaphase", "Telophase",
-                "B", 4, 3093, "easy"));
+                "Find ∫0^1 (4x^3 - 2x + 1) dx.",
+                "1", "2", "3", "0",
+                "A", 4, 3093, "easy"));
 
         unit4Questions.add(new Question(
-                "Which second messenger increases cytoplasmic calcium by releasing it from the endoplasmic reticulum?",
-                "cAMP", "DAG", "IP3", "ATP",
-                "C", 4, 3094, "medium"));
+                "Evaluate ∫ (x^3 - 2x^2 + x) dx.",
+                "x^4/4 - 2x^3/3 + x^2/2 + C", "x^4/4 - x^3 + x^2/2 + C", "x^3/3 - 2x^2 + x + C", "x^4/4 - 2x^2 + x + C",
+                "A", 4, 3094, "medium"));
 
         unit4Questions.add(new Question(
-                "Which protein acts as a tumor suppressor by pausing the cell cycle and initiating DNA repair?",
-                "Cyclin", "CDK", "p53", "MPF",
-                "C", 4, 3095, "medium"));
+                "Compute ∫0^π x cos(x) dx using integration by parts.",
+                "0", "π/2", "1", "π",
+                "B", 4, 3095, "hard"));
 
         unit4Questions.add(new Question(
-                "Which type of signaling involves hormones traveling long distances through the bloodstream?",
-                "Autocrine", "Paracrine", "Endocrine", "Synaptic",
-                "C", 4, 3096, "medium"));
+                "Find ∫ (1/(x^2 - 4)) dx using partial fractions.",
+                "1/4 ln|(x-2)/(x+2)| + C", "1/2 ln|(x-2)/(x+2)| + C", "ln|x-2| - ln|x+2| + C", "ln|x+2| - ln|x-2| + C",
+                "A", 4, 3096, "hard"));
 
         unit4Questions.add(new Question(
-                "Which checkpoint prevents cells from progressing to anaphase if chromosomes are not properly attached?",
-                "G1 checkpoint", "G2 checkpoint", "Spindle checkpoint", "S checkpoint",
-                "C", 4, 3097, "medium"));
+                "Evaluate ∫0^1 (x^4 + x^3 + x^2 + x + 1) dx.",
+                "31/20", "32/20", "30/20", "33/20",
+                "A", 4, 3097, "medium"));
 
         unit4Questions.add(new Question(
-                "Which molecule is a common second messenger that activates protein kinase A (PKA)?",
-                "cAMP", "IP3", "DAG", "Calcium",
-                "A", 4, 3098, "medium"));
+                "Compute ∫ (x^2 cos(x)) dx using integration by parts.",
+                "x^2 sin(x) - 2 ∫ x sin(x) dx + C", "x^2 sin(x) + C", "x sin(x) - ∫ sin(x) dx + C", "x^2 cos(x) + C",
+                "A", 4, 3098, "hard"));
 
         unit4Questions.add(new Question(
-                "Which kinase is activated when cyclin binds to drive progression through the cell cycle?",
-                "CDK", "MPF", "p53", "RAS",
-                "A", 4, 3099, "medium"));
+                "Find ∫0^π/2 sin^2(x) cos(x) dx using substitution.",
+                "1/3", "1/2", "1/4", "2/3",
+                "A", 4, 3099, "hard"));
 
 
         numUnit4Questions = unit4Questions.size();
